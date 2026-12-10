@@ -1,0 +1,127 @@
+{
+  "project": "AI-BOS v1.0",
+  "milestone": "M0",
+  "package_revision": "Evidence System v0.1",
+  "source_baseline": "AI_BOS_M0_v0.0.2-RC2_OwnerAcknowledged",
+  "prepared_on": "2026-12-10",
+  "status": "DRAFT / M0 NO-GO",
+  "summary": {
+    "blockers_open": 6,
+    "all_findings_open": 25,
+    "evidence_slots_missing": 21,
+    "human_signoffs_pending": 5,
+    "m0_acceptance_not_verified": 20
+  },
+  "files": [
+    {
+      "path": "AI-BOS_M0_Evidence_Tracker_v0.1.xlsx",
+      "sha256": "b8c7f94a95f39d1b4dd34b7fdf82e2619dc75bc06aec875048be328b5f9e5f27",
+      "size_bytes": 32177
+    },
+    {
+      "path": "M0-REMEDIATION-EVIDENCE-SOP_KH.md",
+      "sha256": "7c6257c701b535a2b9fc0aa6973e78e3f023df94c41e303196513a1231204145",
+      "size_bytes": 8823
+    },
+    {
+      "path": "README.md",
+      "sha256": "507b83199111adc711724efb12050b0d9f38ddee2bc542cc45e64e57ef9e830a",
+      "size_bytes": 1781
+    },
+    {
+      "path": "_SEED_REFERENCE.json",
+      "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
+      "size_bytes": 19609
+    },
+    {
+      "path": "evidence/AR-01/README.md",
+      "sha256": "1237c9b9a4db9ac709de7cccef75b626185d3c8e562e5e30f01039c24df32a5b",
+      "size_bytes": 821
+    },
+    {
+      "path": "evidence/DO-01/README.md",
+      "sha256": "ac65a98971a8da81455894966ef4e674d13d1f60e7be0276b9328ff6049d2582",
+      "size_bytes": 758
+    },
+    {
+      "path": "evidence/KH-01/README.md",
+      "sha256": "5a1b297f846b43540ba4019f68e3193ece8146484e6aa89e1adccc1eeafcc666",
+      "size_bytes": 715
+    },
+    {
+      "path": "evidence/PM-02/README.md",
+      "sha256": "2aed3c05a1ec6cc99f12c0a8746d4ab267ba3b101a30a5d60b1772c0e3fc0fe5",
+      "size_bytes": 933
+    },
+    {
+      "path": "evidence/SE-01/README.md",
+      "sha256": "4d8f2353776157666422a8454631965cc78a1eefbc6033c5a88aabc7a584b8bc",
+      "size_bytes": 755
+    },
+    {
+      "path": "evidence/SE-04/README.md",
+      "sha256": "84f426cc074248613120afe9f0af646cafc88f2824bfc85b0284bffee1284a3f",
+      "size_bytes": 820
+    },
+    {
+      "path": "governance/M0-FINAL-GATE-DECISION.md",
+      "sha256": "afbdf04cad60e028c86df71523b99762e0bbe31a6caa19c2271fe67e0699dc06",
+      "size_bytes": 1171
+    },
+    {
+      "path": "source/05-THREAT-MODEL_RC2_original.md",
+      "sha256": "df50e069c6b8cff772aecaf028e65c3cddee1d0b1eba978678670f8601633557",
+      "size_bytes": 7772
+    },
+    {
+      "path": "source/06-ACCEPTANCE-CRITERIA_RC2_original.md",
+      "sha256": "61aee8686fc89e34a0590ca841d45e40ab2ed2aa399d2c7f5e8e6e38698c4501",
+      "size_bytes": 5227
+    },
+    {
+      "path": "source/09-ISSUE-REGISTER_RC2_original.csv",
+      "sha256": "10dc814b3a1297fbec6a006c7e0952ee8640998404a6fa18fb66f0a109d83d52",
+      "size_bytes": 11452
+    },
+    {
+      "path": "source/18-OWNER-ACKNOWLEDGEMENT_RC2_original.md",
+      "sha256": "bcbb24a61de489f95db762173b1ea7d1ccf68360c554b820f020b05377f05ba7",
+      "size_bytes": 3265
+    },
+    {
+      "path": "templates/AR-01-CLOSURE-TEMPLATE.md",
+      "sha256": "0f8de6e0d1a2cecc6cecea4c6f608ce5b1aa7eae9fccfd6feb985a94ad887a61",
+      "size_bytes": 2592
+    },
+    {
+      "path": "templates/DO-01-CLOSURE-TEMPLATE.md",
+      "sha256": "c184112aee2e6b27b879b751b20e456f2565c38647f22c4c86bf1aa0dd021f67",
+      "size_bytes": 2948
+    },
+    {
+      "path": "templates/EVIDENCE-REVIEW-RECORD-TEMPLATE.md",
+      "sha256": "e31b6aaf63d67793342297787ceb35b7656828068ee75b0b0da743d65599368e",
+      "size_bytes": 1267
+    },
+    {
+      "path": "templates/KH-01-CLOSURE-TEMPLATE.md",
+      "sha256": "06efc7ed68d932e4fc1d1c7af5bd8be42585e7442fec84f2acb1f78faabafda9",
+      "size_bytes": 3436
+    },
+    {
+      "path": "templates/PM-02-CLOSURE-TEMPLATE.md",
+      "sha256": "39a4d4ac0ac0f7bbaf3caef0a2b86d35da876885dddc71ef02b0933d3e61e100",
+      "size_bytes": 2918
+    },
+    {
+      "path": "templates/SE-01-CLOSURE-TEMPLATE.md",
+      "sha256": "cad5f747c3bd92fbe9c3fc7b6d8593bb40ec213c1403d9af19d0e5f2ba2e9b28",
+      "size_bytes": 2437
+    },
+    {
+      "path": "templates/SE-04-CLOSURE-TEMPLATE.md",
+      "sha256": "7c77b0446a0f87f89944bc5a2bd5eb29f65d67dae8d34b8dc4319019cfc0b130",
+      "size_bytes": 2705
+    }
+  ]
+}

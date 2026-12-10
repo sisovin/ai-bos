@@ -1,0 +1,218 @@
+# =============================================================================
+# Environment and secrets
+# =============================================================================
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.credentials
+credentials.json
+secrets.json
+
+# =============================================================================
+# Dependencies
+# =============================================================================
+node_modules/
+vendor/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.Python
+.venv/
+venv/
+env/
+
+# =============================================================================
+# Build output and generated assets
+# =============================================================================
+dist/
+build/
+out/
+target/
+public/build/
+public/hot
+
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.astro/
+.vercel/
+.netlify/
+.turbo/
+.vite/
+.parcel-cache/
+.webpack-cache/
+.cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+cypress/screenshots/
+cypress/videos/
+storybook-static/
+junit.xml
+*.lcov
+
+# PHP and common backend frameworks
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+!storage/framework/**/.gitignore
+!storage/logs/.gitignore
+public/storage
+.phpunit.cache
+.phpunit.result.cache
+var/cache/
+var/log/
+
+# Python tooling and package builds
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.hypothesis/
+site/
+
+# =============================================================================
+# Logs, runtime data, and local databases
+# =============================================================================
+*.log
+*.log.*
+*.pid
+*.pid.lock
+*.seed
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.sql.gz
+*.dump
+*.rdb
+
+# User-generated uploads and local application data
+uploads/
+media/
+storage/app/private/*
+storage/app/public/*
+!storage/app/**/.gitignore
+
+# =============================================================================
+# Framework and infrastructure local state
+# =============================================================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+!*.tfvars.example
+
+docker-compose.override.yml
+docker-compose.override.yaml
+
+.serverless/
+.aws-sam/
+.wrangler/
+
+# =============================================================================
+# IDEs and editors
+# =============================================================================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.fleet/
+.history/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Bb]in/
+[Oo]bj/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# =============================================================================
+# Operating system files
+# =============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# =============================================================================
+# Archive and backup clutter
+# =============================================================================
+*.bak
+*.backup
+*.orig
+*.rej
+*.patch
+*.diff
+
+# Temporary Office lock files; keep actual audit documents and spreadsheets.
+~$*
+.#*
