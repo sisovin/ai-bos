@@ -185,6 +185,31 @@
     "bytes": 2675
   },
   {
+    "path": "proposals/AI-BOS_Multi-AI_Collaboration_Governance_Framework_v1.0.md",
+    "sha256": "2b549dc375816a703ca30c88514edfd21de4b751f8f8275411e14eaf4f816d89",
+    "bytes": 33343
+  },
+  {
+    "path": "proposals/GOV-CHG-001_Single-Owner_AI-Assisted_Review_Amendment_v1.0.md",
+    "sha256": "009f10d2e938e3385b89442eba2e73d4842a3dac9fb497b24987414bc8272ca4",
+    "bytes": 4024
+  },
+  {
+    "path": "proposals/GOV-DEC-001_Owner_Adoption_Record.md",
+    "sha256": "be7cc1b03f4242f281f861e3b4d67534a2f98e8f0aed6b47e57e6b025f5022d7",
+    "bytes": 3683
+  },
+  {
+    "path": "proposals/Multi-AI_Work_Packet_Template_v1.0.json",
+    "sha256": "03e4ce9d6fb80c87f0c109a396768e5c994ad7d7ee5501bda00ca0e107918919",
+    "bytes": 1864
+  },
+  {
+    "path": "proposals/README.md",
+    "sha256": "00ccfcf1ee5834d37311b7c5c8ecf0ab532edc0fa6fa4fcf85bba37fbe845532",
+    "bytes": 1428
+  },
+  {
     "path": "rc2/docs/01-PRD.md",
     "sha256": "ca19626d9e64375f0fe20216b10c614364e08e85abcda3afce4cc2f22640bae2",
     "bytes": 13944

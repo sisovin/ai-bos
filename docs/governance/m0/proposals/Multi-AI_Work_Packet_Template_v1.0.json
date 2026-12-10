@@ -1,0 +1,58 @@
+{
+  "schema_version": "aibos-handoff-1.0",
+  "template_status": "UNFILLED_NOT_AUTHORIZED",
+  "work_id": "TO_BE_ASSIGNED",
+  "source_issue": "https://github.com/sisovin/ai-bos/issues/2",
+  "milestone": "M0.2",
+  "owner": {
+    "name": "Chieng Sisovin",
+    "authority": "Sole Human Project Owner",
+    "authenticated_approval_reference": null
+  },
+  "request": {
+    "title": "TO_BE_DEFINED",
+    "objective": "TO_BE_DEFINED",
+    "risk_class": "L0_OR_L1_OR_L2_OR_L3",
+    "data_classification": "PUBLIC_OR_INTERNAL_OR_CONFIDENTIAL_OR_RESTRICTED",
+    "approved_scope": "TO_BE_DEFINED",
+    "assigned_ai_system": "ChatGPT_OR_Gemini_OR_Claude_OR_Copilot",
+    "assigned_role": "TO_BE_DEFINED"
+  },
+  "inputs": [
+    {
+      "source_uri_or_path": "TO_BE_DEFINED",
+      "git_commit_or_version": "TO_BE_CAPTURED",
+      "sha256": "TO_BE_CAPTURED",
+      "redacted": false
+    }
+  ],
+  "permissions": {
+    "allowed_actions": ["READ_SANITIZED_INPUT", "WRITE_DRAFT_ONLY"],
+    "prohibited_actions": ["MERGE", "PRODUCTION_DEPLOY", "SHARE_SECRETS", "SEND_RESTRICTED_DATA", "AUTO_APPROVE"],
+    "allowed_destination": null,
+    "expires_at": null
+  },
+  "acceptance": {
+    "expected_deliverables": ["CITED_ANALYSIS", "UNCERTAINTY_REGISTER", "REVIEW_NOTES"],
+    "tests_required": [],
+    "evidence_location": "docs/governance/m0/evidence-management/",
+    "review_function": "TO_BE_DEFINED",
+    "human_reviewer_count": 1,
+    "independence": "SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT"
+  },
+  "execution": {
+    "state": "NOT_STARTED",
+    "actual_tool_calls_or_commands": [],
+    "test_results": [],
+    "artifact_sha256": null,
+    "limitations": [],
+    "open_risks": []
+  },
+  "decision": {
+    "status": "PENDING_HUMAN_APPROVAL",
+    "scope_exact_action": null,
+    "reviewed_diff_or_payload_sha256": null,
+    "risk_accepted": false,
+    "decision_time": null
+  }
+}
