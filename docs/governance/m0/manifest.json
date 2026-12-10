@@ -160,6 +160,41 @@
     "bytes": 2705
   },
   {
+    "path": "m0-2/pm-02/M0-2_WORKSTREAM_HANDOFFS_v0.1.md",
+    "sha256": "cc44a6794676f67d9b88ba32eb1bc77d472018e2068bfa1aa2987481ee65147a",
+    "bytes": 8936
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
+    "sha256": "9b59222f2c3ec04f0c754aff3b1085fe93fcc0dab3b1d31a98d321528b37bd12",
+    "bytes": 6147
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_EVIDENCE_AND_GATE_PROTOCOL_v0.1.md",
+    "sha256": "a0d055b6b3ac27833e1c0e28214140e1084faffbf64ef0c3c9eaaf86d2c8a8eb",
+    "bytes": 6291
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_EVIDENCE_INDEX_v0.1.json",
+    "sha256": "2b42dbc1033768edbf901167a582eba5ea3f4ae26e3c5f812cd1423fc05d69bc",
+    "bytes": 2088
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",
+    "sha256": "6e82ac00a4b1cf4fa13b803308451d70e012a12987dc3cd34b355b60eb6b979f",
+    "bytes": 5644
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md",
+    "sha256": "48b4f4a0ccd0a76f31d78085fca0f186468624debfd08b70648dfbdf23d9196d",
+    "bytes": 3006
+  },
+  {
+    "path": "m0-2/pm-02/README.md",
+    "sha256": "50aad2ed04e8755995a27d2bd57c684f8d6fdcedf6fdf92c14bdedc546f96310",
+    "bytes": 2564
+  },
+  {
     "path": "M0-AUDIT-REPORT_v0.4.md",
     "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
     "bytes": 9249
