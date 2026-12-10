@@ -1,37 +1,51 @@
 {
   "project": "AI-BOS v1.0",
   "milestone": "M0",
-  "package_revision": "Evidence System v0.1",
-  "source_baseline": "AI_BOS_M0_v0.0.2-RC2_OwnerAcknowledged",
+  "package_revision": "Evidence Management v0.1 with audited Tracker v0.1.1",
+  "source_baseline": "AI-BOS M0 v0.0.2-RC2 Owner-Acknowledged",
   "prepared_on": "2026-12-10",
-  "status": "DRAFT / M0 NO-GO",
+  "status": "AUDITED PACKAGE / M0 NO-GO",
+  "scope": "All files under evidence-management/ except this manifest itself.",
   "summary": {
     "blockers_open": 6,
     "all_findings_open": 25,
     "evidence_slots_missing": 21,
     "human_signoffs_pending": 5,
-    "m0_acceptance_not_verified": 20
+    "m0_acceptance_not_verified": 20,
+    "risk_treatment_records_incomplete": 18,
+    "actual_closure_evidence_files_present": 0,
+    "acceptance_erratum_human_acknowledgement": "Pending"
   },
   "files": [
+    {
+      "path": "_SEED_REFERENCE.json",
+      "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
+      "size_bytes": 19609
+    },
+    {
+      "path": "AI-BOS_M0_Audit_Report_v0.4.md",
+      "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
+      "size_bytes": 9249
+    },
+    {
+      "path": "AI-BOS_M0_Evidence_Tracker_v0.1.1.xlsx",
+      "sha256": "203df1d816b6bcc3d40b6cb4b30950f2511c53557b2afe8cad4ce7a8b8777611",
+      "size_bytes": 46935
+    },
     {
       "path": "AI-BOS_M0_Evidence_Tracker_v0.1.xlsx",
       "sha256": "b8c7f94a95f39d1b4dd34b7fdf82e2619dc75bc06aec875048be328b5f9e5f27",
       "size_bytes": 32177
     },
     {
-      "path": "M0-REMEDIATION-EVIDENCE-SOP_KH.md",
-      "sha256": "7c6257c701b535a2b9fc0aa6973e78e3f023df94c41e303196513a1231204145",
-      "size_bytes": 8823
+      "path": "AI-BOS_M0_Merge_README_v0.4.md",
+      "sha256": "9b37e011cc0a0c43cb685687c7c7a24149eadb6bcb86a4ff33a8803ac598d2aa",
+      "size_bytes": 2258
     },
     {
-      "path": "README.md",
-      "sha256": "507b83199111adc711724efb12050b0d9f38ddee2bc542cc45e64e57ef9e830a",
-      "size_bytes": 1781
-    },
-    {
-      "path": "_SEED_REFERENCE.json",
-      "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
-      "size_bytes": 19609
+      "path": "evidence/.gitkeep",
+      "sha256": "7aa26a0efa5df4585654c7344b3dd0d94990512032516196e682a505d0ad811c",
+      "size_bytes": 27
     },
     {
       "path": "evidence/AR-01/README.md",
@@ -64,9 +78,34 @@
       "size_bytes": 820
     },
     {
+      "path": "governance/.gitkeep",
+      "sha256": "08a170ae02ab8ded5e18acf60ded4ce699d7bb99d0001ee99600afe254da1552",
+      "size_bytes": 29
+    },
+    {
+      "path": "governance/M0-ACCEPTANCE-SEQUENCING-ERRATUM.md",
+      "sha256": "8ddea478a4e311794d73bbf817ed7ff1a45228dd8980d8eb53fcab573bd83f9c",
+      "size_bytes": 1972
+    },
+    {
       "path": "governance/M0-FINAL-GATE-DECISION.md",
-      "sha256": "afbdf04cad60e028c86df71523b99762e0bbe31a6caa19c2271fe67e0699dc06",
-      "size_bytes": 1171
+      "sha256": "9c05c957c4d84cee82b93bc4c9f44732a080fec7e85c7076bcdd890a6283f5e5",
+      "size_bytes": 2040
+    },
+    {
+      "path": "M0-REMEDIATION-EVIDENCE-SOP_KH.md",
+      "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
+      "size_bytes": 10586
+    },
+    {
+      "path": "README.md",
+      "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
+      "size_bytes": 2235
+    },
+    {
+      "path": "source/.gitkeep",
+      "sha256": "8375b955133a051a69f27b07156144c5d9ac6f5e3829ef439b9ccb33a113e3bd",
+      "size_bytes": 25
     },
     {
       "path": "source/05-THREAT-MODEL_RC2_original.md",
@@ -87,6 +126,11 @@
       "path": "source/18-OWNER-ACKNOWLEDGEMENT_RC2_original.md",
       "sha256": "bcbb24a61de489f95db762173b1ea7d1ccf68360c554b820f020b05377f05ba7",
       "size_bytes": 3265
+    },
+    {
+      "path": "templates/.gitkeep",
+      "sha256": "69d802906125dee2fbca1e7f795edcbc743a372c78a8fb6a0f3361424d5e9832",
+      "size_bytes": 28
     },
     {
       "path": "templates/AR-01-CLOSURE-TEMPLATE.md",
@@ -123,5 +167,11 @@
       "sha256": "7c77b0446a0f87f89944bc5a2bd5eb29f65d67dae8d34b8dc4319019cfc0b130",
       "size_bytes": 2705
     }
-  ]
+  ],
+  "coverage": {
+    "scope": "All regular tracked files under evidence-management/ except MANIFEST_SHA256.json itself",
+    "actual_files_excluding_manifest": 30,
+    "manifest_entries": 30,
+    "self_excluded": true
+  }
 }
