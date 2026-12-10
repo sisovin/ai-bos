@@ -196,8 +196,18 @@
   },
   {
     "path": "proposals/GOV-DEC-001_Owner_Adoption_Record.md",
-    "sha256": "be7cc1b03f4242f281f861e3b4d67534a2f98e8f0aed6b47e57e6b025f5022d7",
-    "bytes": 3683
+    "sha256": "13dc38a3b626a4c706ee6cd1949ca641488abf10eeb050e31727752f4a880f78",
+    "bytes": 4414
+  },
+  {
+    "path": "proposals/GOV-ERR-002_Work_Packet_Compatibility_v1.0.1.md",
+    "sha256": "ff7397132074edeca2362d2f5ff9385008f141fecfa6ad88a9510232846ea37f",
+    "bytes": 6560
+  },
+  {
+    "path": "proposals/Multi-AI_Work_Packet_Template_v1.0.1.json",
+    "sha256": "f092fe52ac0d5deef15d32085913a1ba0934eb1e24a915071da8fc2133c03b37",
+    "bytes": 2052
   },
   {
     "path": "proposals/Multi-AI_Work_Packet_Template_v1.0.json",
@@ -206,8 +216,8 @@
   },
   {
     "path": "proposals/README.md",
-    "sha256": "00ccfcf1ee5834d37311b7c5c8ecf0ab532edc0fa6fa4fcf85bba37fbe845532",
-    "bytes": 1428
+    "sha256": "72e3963daa7fb0bb75ba3f3ca695747d90e66d41b4c9ee8f776d2388c2e177f5",
+    "bytes": 2925
   },
   {
     "path": "rc2/docs/01-PRD.md",

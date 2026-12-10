@@ -32,7 +32,9 @@ This record is intentionally separate from the frozen source documents, which re
 ## Ratification and traceability
 
 **Owner chat approval:** Recorded as the user's explicit statement on this version.  
-**Authenticated GitHub PR review / approval reference:** Pending (to be linked after the owner reviews the exact repository diff).  
+**Authenticated GitHub scoped owner endorsement:** [PR #3 review comment](https://github.com/sisovin/ai-bos/pull/3), submitted by `sisovin` on **2026-12-10 13:28:45 UTC**; expressly approves the *working multi-AI collaboration model*, does **not** authorize merge, close a blocker or approve M0. Since the PR is owner-authored, this is an authenticated comment, not a formal GitHub `APPROVE` review.  
+**Separate merge authorization:** The owner subsequently requested PR #3 review and merge in ChatGPT; exact corrected branch contents still require evidence-based technical review.  
+**Schema correction:** [GOV-ERR-002 v1.0.1](GOV-ERR-002_Work_Packet_Compatibility_v1.0.1.md) introduces the mandatory-field-compatible [work packet v1.0.1](Multi-AI_Work_Packet_Template_v1.0.1.json). The v1.0 packet remains unchanged for historical traceability and is not operationally conformant.  
 **Professional independence:** Not asserted.  
 **Human project milestone decision (`M0-AC-020`):** Not made.  
-**Next:** Review the governance-only PR; use reviewed work packets, evidence registers and remaining M0.2 blocker procedures.
+**Next:** Track M0.2 blocker remediation, exact evidence and human decisions separately; keep M0 NO-GO.

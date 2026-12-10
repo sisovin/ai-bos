@@ -1,0 +1,79 @@
+{
+  "schema_version": "aibos-handoff-1.0.1",
+  "template_status": "UNFILLED_NOT_AUTHORIZED",
+  "work_id": "TO_BE_ASSIGNED",
+  "parent_issue": "https://github.com/sisovin/ai-bos/issues/2",
+  "milestone": "M0.2",
+  "requester": {
+    "human_owner": "Chieng Sisovin",
+    "role": "Sole Human Project Owner",
+    "authenticated_request_reference": null
+  },
+  "approved_scope": null,
+  "risk_class": null,
+  "data_classification": null,
+  "allowed_sources": [],
+  "source_versions/hashes": [],
+  "assigned_AI_role": null,
+  "tools_allowed": [],
+  "prohibited_actions": [
+    "MERGE_PR",
+    "DEPLOY",
+    "SEND_RESTRICTED_DATA",
+    "ACCESS_SECRETS",
+    "AUTO_APPROVE",
+    "CLOSE_BLOCKER",
+    "MARK_M0_GO",
+    "START_M1"
+  ],
+  "expected_deliverables": [],
+  "acceptance_tests": [],
+  "handoff_destinations": [],
+  "due_context": {
+    "requested_by": null,
+    "due_at": null,
+    "expires_at": null,
+    "timezone": "Asia/Phnom_Penh"
+  },
+  "budget_cap": {
+    "currency": "USD",
+    "maximum_total_spend": 0,
+    "maximum_provider_calls": 0,
+    "maximum_tokens": 0,
+    "paid_api_usage_allowed": false
+  },
+  "reviewer": {
+    "human_owner": "Chieng Sisovin",
+    "function_id": null,
+    "conflict_of_interest_declared": false,
+    "independent_qualified_human_review_verified": false,
+    "actual_reviewer_record": null
+  },
+  "approval_state": "DRAFT_NOT_APPROVED",
+  "trace_id": null,
+  "approval_binding": {
+    "authenticated_reference": null,
+    "approved_exact_action": null,
+    "approved_payload_sha256": null,
+    "approved_target": null,
+    "approver_identity": null,
+    "approved_at": null,
+    "expires_at": null,
+    "revocation_reference": null
+  },
+  "evidence": {
+    "artifact_paths": [],
+    "sha256_verified": false,
+    "verification_record": null,
+    "executed_tests": [],
+    "findings": [],
+    "limitations": []
+  },
+  "execution": {
+    "state": "NOT_STARTED",
+    "applied_changes": [],
+    "actual_commands_or_tools": [],
+    "final_record": null
+  },
+  "independence": "SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT"
+}
