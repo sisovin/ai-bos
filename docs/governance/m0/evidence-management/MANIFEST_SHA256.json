@@ -18,6 +18,16 @@
   },
   "files": [
     {
+      "path": "_SEED_REFERENCE.json",
+      "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
+      "size_bytes": 19609
+    },
+    {
+      "path": "AI-BOS_M0_Audit_Report_v0.4.md",
+      "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
+      "size_bytes": 9249
+    },
+    {
       "path": "AI-BOS_M0_Evidence_Tracker_v0.1.1.xlsx",
       "sha256": "203df1d816b6bcc3d40b6cb4b30950f2511c53557b2afe8cad4ce7a8b8777611",
       "size_bytes": 46935
@@ -28,19 +38,9 @@
       "size_bytes": 32177
     },
     {
-      "path": "M0-REMEDIATION-EVIDENCE-SOP_KH.md",
-      "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
-      "size_bytes": 10586
-    },
-    {
-      "path": "README.md",
-      "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
-      "size_bytes": 2235
-    },
-    {
-      "path": "_SEED_REFERENCE.json",
-      "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
-      "size_bytes": 19609
+      "path": "AI-BOS_M0_Merge_README_v0.4.md",
+      "sha256": "9b37e011cc0a0c43cb685687c7c7a24149eadb6bcb86a4ff33a8803ac598d2aa",
+      "size_bytes": 2258
     },
     {
       "path": "evidence/.gitkeep",
@@ -91,6 +91,16 @@
       "path": "governance/M0-FINAL-GATE-DECISION.md",
       "sha256": "9c05c957c4d84cee82b93bc4c9f44732a080fec7e85c7076bcdd890a6283f5e5",
       "size_bytes": 2040
+    },
+    {
+      "path": "M0-REMEDIATION-EVIDENCE-SOP_KH.md",
+      "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
+      "size_bytes": 10586
+    },
+    {
+      "path": "README.md",
+      "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
+      "size_bytes": 2235
     },
     {
       "path": "source/.gitkeep",
@@ -157,5 +167,11 @@
       "sha256": "7c77b0446a0f87f89944bc5a2bd5eb29f65d67dae8d34b8dc4319019cfc0b130",
       "size_bytes": 2705
     }
-  ]
+  ],
+  "coverage": {
+    "scope": "All regular tracked files under evidence-management/ except MANIFEST_SHA256.json itself",
+    "actual_files_excluding_manifest": 30,
+    "manifest_entries": 30,
+    "self_excluded": true
+  }
 }

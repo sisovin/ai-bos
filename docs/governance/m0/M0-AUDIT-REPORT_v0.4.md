@@ -113,7 +113,7 @@ Excel formulas are workflow controls only. They do not prove file existence, cry
 - The original Evidence Tracker v0.1 was retained unchanged.
 - The new active tracker is v0.1.1.
 - The evidence subpackage manifest and package-level M0 manifest were regenerated after edits.
-- The final ZIP is checked for CRC integrity and all manifest entries are re-hashed after packaging. Final verification found 54/54 M0 manifest entries, 28/28 Evidence Management manifest entries, and 70/70 archive-root manifest entries present with matching SHA-256 and file sizes. All 18 original RC2 documents remained byte-for-byte unchanged; all four source snapshots matched their RC2 counterparts. The updated workbook recalculated with no formula error cells and displayed the expected current NO-GO state (6 blockers blocked, 0 valid evidence, 0 sign-offs, 0 risk records complete, 7 critical decisions pending, 19 other findings open, AC-020 not recorded).
+- The final ZIP is checked for CRC integrity and all manifest entries are re-hashed after packaging. Source ZIP verification found 54/54 M0 manifest entries, 28/28 Evidence Management manifest entries, and 70/70 archive-root manifest entries present with matching SHA-256 and file sizes. All 18 original RC2 documents remained byte-for-byte unchanged; all four source snapshots matched their RC2 counterparts. The updated workbook recalculated with no formula error cells and displayed the expected current NO-GO state (6 blockers blocked, 0 valid evidence, 0 sign-offs, 0 risk records complete, 7 critical decisions pending, 19 other findings open, AC-020 not recorded).
 
 ## 7. Acceptance verdict
 
@@ -123,3 +123,10 @@ Excel formulas are workflow controls only. They do not prove file existence, cry
 **M1 authorization:** NOT GRANTED.
 
 Next valid action is to review this audited package, then collect real human appointments, evidence, independent reviews, and the Project Owner's final decision.
+
+
+## Repository PR #1 follow-up verification (2026-12-10)
+
+The preceding **54/54 M0** and **28/28 Evidence Management** figures refer to the **original audited ZIP snapshot**, not the subsequently integrated Git repository. After the PR #1 manifest-coverage correction, the Git tree contains **57 M0 files** excluding `docs/governance/m0/manifest.json` and **30 Evidence Management files** excluding `evidence-management/MANIFEST_SHA256.json`. Both corrected manifests cover their entire stated scopes (**57/57** and **30/30**, respectively). The M0 manifest includes the Evidence Management manifest itself. The original archive-root result **70/70** remains a historical ZIP-snapshot verification, not a claim about total Git repository files.
+
+The original RC2 review documents remain unchanged; M0 remains **NO-GO**, and the correction does not confer M1 authorization.

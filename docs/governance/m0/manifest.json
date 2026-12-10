@@ -5,29 +5,14 @@
     "bytes": 39352
   },
   {
-    "path": "M0-AUDIT-REPORT_v0.4.md",
-    "sha256": "a9788f33f4c242b226a6cf48396e1d7c3ce6539b3892f91afabfe50f6dc9fedb",
-    "bytes": 8370
+    "path": "evidence-management/_SEED_REFERENCE.json",
+    "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
+    "bytes": 19609
   },
   {
-    "path": "M0-GATE-ASSESSMENT.md",
-    "sha256": "f484d67cd7f73310d67d369ea6b72a9c6e4bb74f9d701ae5b568f9428421feb1",
-    "bytes": 3742
-  },
-  {
-    "path": "M0-MILESTONE.md",
-    "sha256": "3dbc8f0d67bc6ccceef07e4767d5f776561a70d22ff2e16cd597011b5d5fa6cb",
-    "bytes": 2935
-  },
-  {
-    "path": "M0-PACKAGE-CHANGELOG_v0.4.md",
-    "sha256": "9e965d6e47f409293dbe77fd9f8fa6d8b6ab84f5ca7611a0ae61f070c9d8af08",
-    "bytes": 1749
-  },
-  {
-    "path": "README.md",
-    "sha256": "a24fe6efde2798cad7d9415149b3db10df6bac1b21c054fdfd7fc0b47a2f42d2",
-    "bytes": 4742
+    "path": "evidence-management/AI-BOS_M0_Audit_Report_v0.4.md",
+    "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
+    "bytes": 9249
   },
   {
     "path": "evidence-management/AI-BOS_M0_Evidence_Tracker_v0.1.1.xlsx",
@@ -40,24 +25,9 @@
     "bytes": 32177
   },
   {
-    "path": "evidence-management/M0-REMEDIATION-EVIDENCE-SOP_KH.md",
-    "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
-    "bytes": 10586
-  },
-  {
-    "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "414b6b66a5688b6b57314357d7b52166b4b93dc78861a0bba17af1c3fbde00c3",
-    "bytes": 5459
-  },
-  {
-    "path": "evidence-management/README.md",
-    "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
-    "bytes": 2235
-  },
-  {
-    "path": "evidence-management/_SEED_REFERENCE.json",
-    "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
-    "bytes": 19609
+    "path": "evidence-management/AI-BOS_M0_Merge_README_v0.4.md",
+    "sha256": "9b37e011cc0a0c43cb685687c7c7a24149eadb6bcb86a4ff33a8803ac598d2aa",
+    "bytes": 2258
   },
   {
     "path": "evidence-management/evidence/.gitkeep",
@@ -108,6 +78,21 @@
     "path": "evidence-management/governance/M0-FINAL-GATE-DECISION.md",
     "sha256": "9c05c957c4d84cee82b93bc4c9f44732a080fec7e85c7076bcdd890a6283f5e5",
     "bytes": 2040
+  },
+  {
+    "path": "evidence-management/M0-REMEDIATION-EVIDENCE-SOP_KH.md",
+    "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
+    "bytes": 10586
+  },
+  {
+    "path": "evidence-management/MANIFEST_SHA256.json",
+    "sha256": "34d392f48dfac8b7d1d05f684160fa04a8777d594812102c56db5de903c8cdb2",
+    "bytes": 6022
+  },
+  {
+    "path": "evidence-management/README.md",
+    "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
+    "bytes": 2235
   },
   {
     "path": "evidence-management/source/.gitkeep",
@@ -175,9 +160,29 @@
     "bytes": 2705
   },
   {
-    "path": "rc2/README.md",
-    "sha256": "e623eb1f76c038d0b04cdedef086882e19e66e3160c861dad5c864c629b9b51e",
-    "bytes": 523
+    "path": "M0-AUDIT-REPORT_v0.4.md",
+    "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
+    "bytes": 9249
+  },
+  {
+    "path": "M0-GATE-ASSESSMENT.md",
+    "sha256": "f484d67cd7f73310d67d369ea6b72a9c6e4bb74f9d701ae5b568f9428421feb1",
+    "bytes": 3742
+  },
+  {
+    "path": "M0-MILESTONE.md",
+    "sha256": "3dbc8f0d67bc6ccceef07e4767d5f776561a70d22ff2e16cd597011b5d5fa6cb",
+    "bytes": 2935
+  },
+  {
+    "path": "M0-PACKAGE-CHANGELOG_v0.4.md",
+    "sha256": "637980cb6cdcb820bd2e4518b529834ff5cff0703b1bee5d37630bca1bbe476f",
+    "bytes": 2352
+  },
+  {
+    "path": "M0-REPOSITORY-INTEGRATION-NOTE_v0.4.md",
+    "sha256": "f94489ce7929fea3893a55150e1b1a9aebeb5a571b5e664265803b086c9c8e32",
+    "bytes": 2675
   },
   {
     "path": "rc2/docs/01-PRD.md",
@@ -268,5 +273,15 @@
     "path": "rc2/docs/18-PROJECT-OWNER-ACKNOWLEDGEMENT.md",
     "sha256": "bcbb24a61de489f95db762173b1ea7d1ccf68360c554b820f020b05377f05ba7",
     "bytes": 3265
+  },
+  {
+    "path": "rc2/README.md",
+    "sha256": "e623eb1f76c038d0b04cdedef086882e19e66e3160c861dad5c864c629b9b51e",
+    "bytes": 523
+  },
+  {
+    "path": "README.md",
+    "sha256": "1052ce359ac388a2127cf631d96a7e58cefc9ed4d3eca6a4148d54692389fca9",
+    "bytes": 4746
   }
 ]

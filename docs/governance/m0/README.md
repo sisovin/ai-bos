@@ -1,7 +1,7 @@
 # AI-BOS v1.0 — M0 Requirements & Architecture Review Package
 
 **Baseline:** v0.0.2-RC2 | **Date:** ១០ ធ្នូ ២០២៦  
-**Status:** **OWNER-ACKNOWLEDGED REVIEW CANDIDATE — NOT FINAL APPROVED**  
+**Status:** **OWNER-ACKNOWLEDGED REVIEW CANDIDATE — FINAL APPROVAL PENDING**  
 **Reference business:** Healthcare & NGO Administration  
 **Pilot:** Multi-Agent Monthly Operational Reporting  
 **Localization:** Khmer-first, multilingual-ready

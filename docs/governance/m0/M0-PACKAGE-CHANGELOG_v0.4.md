@@ -27,3 +27,12 @@
 ## Current governance state
 
 25 findings remain open (6 BLOCKER, 11 HIGH, 8 MEDIUM). Actual closure evidence and human sign-offs remain absent. M0 remains NO-GO; M1 is not authorized.
+
+
+## v0.4.1 — PR #1 manifest inventory correction (2026-12-10)
+
+- Corrected M0 manifest scope from 54 entries to **57/57 repository files**, excluding its own manifest.
+- Corrected Evidence Management manifest scope from 28 to **30/30 repository files**, excluding its own manifest.
+- Included previously omitted integration note and audit/merge documents; recomputed affected SHA-256 values and sizes.
+- Distinguished original archive snapshot counts (70/70, 54/54, 28/28) from final integrated repository coverage (57/57, 30/30).
+- Corrected M0 README approval-status grammar. M0 remains **NO-GO**.

@@ -17,7 +17,7 @@
 
 ## Verification boundary
 
-The uploaded ZIP passed integrity verification. Its root manifest verified 70/70 files, its M0 manifest 54/54 files, and its evidence manifest 28/28 files before repository reconciliation. The repository manifests are now scoped to the integrated repository contents and explicitly account for the retained Word assessment and seed reference.
+The original audited ZIP snapshot verified **70/70 archive-root**, **54/54 M0**, and **28/28 Evidence Management** files. These are historical ZIP figures, not the current Git tree inventory. In this corrected PR branch, M0 manifest coverage is **57/57** and Evidence Management manifest coverage is **30/30**, each excluding its own manifest. The M0 manifest includes the Evidence Management manifest and all other M0 files. The retained Word assessment and seed-reference hashes are included.
 
 This is a documentation and governance integration only. No application code, database migrations, runtime configuration, provider integrations, external systems, or deployments were changed. No runtime or application tests are claimed.
 
