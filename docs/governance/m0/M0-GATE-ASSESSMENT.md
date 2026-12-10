@@ -41,3 +41,20 @@ The project owner has approved fourteen *strategic* architecture decisions. Full
 - *Approved M0 strategic direction* ≠ authorization to deploy.
 
 **No implementation, repository changes, provider calls, migrations or deployment were undertaken during this document review.**
+
+
+## Archive integration audit (ai-bos.zip)
+
+The supplied ZIP was inspected as an archive. ZIP integrity passed. The archive contains the 18 RC2 documents, the Evidence Management System, six blocker drop-folder READMEs, six closure templates, 21 required evidence slots, 18 threat records, 20 M0 acceptance criteria, five review-signoff rows, and 25 issue-register findings.
+
+The audit identified and corrected:
+- Root M0 manifest paths that pointed to `docs/...` instead of the actual `rc2/docs/...` location.
+- Wrapper-document path references that did not match the repository layout.
+- The circular wording that required M0-AC-020 to pass before the final decision could be recorded.
+- Evidence-tracker controls that previously relied on hash length alone and did not make manual SHA-256 re-verification explicit.
+- Missing risk-treatment completeness visibility for all 18 threats.
+- Missing root and scaffold README files; these now explicitly state that application code is not included.
+
+The original RC2 source documents `rc2/docs/01`–`rc2/docs/18` are preserved unchanged by this audit revision. The evidence folders still contain instructions/placeholders only; no actual blocker closure evidence or human approvals were added.
+
+**Current verdict remains NO-GO.** This archive audit is not an independent human sign-off, application-code audit, runtime test, or authorization to start M1.
