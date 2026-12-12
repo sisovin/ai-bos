@@ -1,7 +1,7 @@
 # EV-PM-02-02 — Separate Human Evidence-Review Decision v0.1
 
-**Evidence ID:** `EV-PM-02-02`  
-**Status:** PENDING / NOT HUMAN-SIGNED / NOT AN EVIDENCE-ACCEPTANCE VERDICT  
+**Evidence ID:** `EV-PM-02-02`
+**Status:** AI TECHNICAL PRE-REVIEW COMPLETE / HUMAN DECISION PENDING / NOT HUMAN-SIGNED / NOT AN EVIDENCE-ACCEPTANCE VERDICT
 **Scope:** Submitted owner Conflict-of-Interest Attestation and linked Permission/SoD Matrix, **not** PM-02 closure, M0 GO or M1 authorization.
 
 ## 1. Exact reviewed evidence
@@ -30,16 +30,37 @@
 - [ ] **REJECT**.
 - [ ] **BLOCKED — INDEPENDENT SPECIALIST ASSURANCE REQUIRED**.
 
-**Human reviewer (actual person):** PENDING  
-**Reviewer authority and conflict disclosure:** PENDING  
-**Independent specialist reviewer (if required):** NOT VERIFIED  
-**Reviewed commit + document versions:** PENDING  
-**Hash-check command, actual result, reviewer and time:** PENDING  
-**Decision rationale and any dissent:** PENDING  
-**Conditions / residual risks / expiry:** PENDING  
-**Personally authenticated decision URL / signed artifact:** PENDING  
-**Decision date/time:** PENDING  
+**Human reviewer (actual person):** PENDING
+**Reviewer authority and conflict disclosure:** PENDING
+**Independent specialist reviewer (if required):** NOT VERIFIED
+**Reviewed commit + document versions:** PENDING
+**Hash-check command, actual result, reviewer and time:** PENDING
+**Decision rationale and any dissent:** PENDING
+**Conditions / residual risks / expiry:** PENDING
+**Personally authenticated decision URL / signed artifact:** PENDING
+**Decision date/time:** PENDING
 
-## 4. Non-authorization reminder
+## 4. AI technical pre-review result — NOT A HUMAN DECISION
+
+**Technical disposition:** [x] **REQUIRE CHANGES**
+
+**Verified findings:**
+
+- The live GitHub comment `7652723066` belongs to account `sisovin`, has `author_association: OWNER`, and was created at `2026-12-12T13:49:45Z`; the reported last edit timestamp is `2026-12-12T14:45:06Z`.
+- The live comment body and the captured snapshot both contain 6,065 UTF-8 bytes and SHA-256 `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e`.
+- The source explicitly discloses the structural single-owner conflict and limits the decision to a working governance procedure.
+- The source does not authorize PM-02 closure, M0 GO or M1.
+
+**Required changes before human acceptance:**
+
+- An actual human reviewer must identify their name, role, authority and conflict status.
+- The reviewer must independently recompute the snapshot hash and exact byte length using a reproducible procedure.
+- The reviewer must identify the exact commit/document versions inspected and state the resulting permission/SoD review.
+- The reviewer must provide an authenticated decision reference or signed artifact.
+- If independent specialist assurance is determined to be required, the reviewer must remain separate from the project owner and identify the qualified specialist.
+
+This AI technical pre-review does **not** constitute a human review, professional certification or evidence acceptance. The blank human-choice section above remains for the actual human reviewer.
+
+## 5. Non-authorization reminder
 
 This blank form is an AI-prepared **review request**, not a decision. The project owner must submit the applicable review decision personally on the relevant PR or via a verifiable signed record. If independence is mandated, a separate qualified human review must occur first. Acceptance of `EV-PM-02-02` alone does not close PM-02. `PM-02 OPEN / M0 NO-GO / M1 NOT AUTHORIZED`.

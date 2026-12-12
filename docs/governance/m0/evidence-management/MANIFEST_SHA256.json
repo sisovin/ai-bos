@@ -63,9 +63,24 @@
       "size_bytes": 715
     },
     {
+      "path": "evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
+      "sha256": "f8d408ab0fde4f1b71417dc41aeae0e8b0da9bdc80bcface12c3e052676a1a11",
+      "size_bytes": 4512
+    },
+    {
+      "path": "evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
+      "sha256": "528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e",
+      "size_bytes": 6065
+    },
+    {
+      "path": "evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
+      "sha256": "33cd828f18373d8c4c59b7dbd93b08a1e7a93fd8e4831f8aa6776daf6613fdbd",
+      "size_bytes": 5708
+    },
+    {
       "path": "evidence/PM-02/README.md",
-      "sha256": "2aed3c05a1ec6cc99f12c0a8746d4ab267ba3b101a30a5d60b1772c0e3fc0fe5",
-      "size_bytes": 933
+      "sha256": "3f01e0f7a0ae89f5361fd63131308a3e4ca132bb3be535a1945f2c95eca6c455",
+      "size_bytes": 2798
     },
     {
       "path": "evidence/SE-01/README.md",
@@ -170,8 +185,8 @@
   ],
   "coverage": {
     "scope": "All regular tracked files under evidence-management/ except MANIFEST_SHA256.json itself",
-    "actual_files_excluding_manifest": 30,
-    "manifest_entries": 30,
+    "actual_files_excluding_manifest": 33,
+    "manifest_entries": 33,
     "self_excluded": true
   }
 }

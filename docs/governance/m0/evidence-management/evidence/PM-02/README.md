@@ -15,6 +15,16 @@ Evidence IDs ដែលត្រូវការសម្រាប់ PM-02:
 - [Original personally submitted GitHub comment](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066) (as reported by the Project Owner; authored on GitHub under `sisovin`).
 - [Captured exact comment snapshot](EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md), SHA-256: `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e`.
 - [Source and document-hash technical verification](EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md).
-- [Separate human evidence-review decision form](EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md), currently **UNSIGNED / PENDING**.
+- [Separate human evidence-review decision form](EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md), with **AI technical pre-review: REQUIRE CHANGES** and **human decision: UNSIGNED / PENDING**.
 
 **Scope:** Owner has approved a working governance procedure, not this evidence item's formal human acceptance or the milestone gate. The comment may be edited, so any future source edit requires SHA-256 recapture and revision. No independent qualified human assessment is asserted.
+
+## Evidence metadata
+
+| Artifact | State | SHA-256 verification |
+|---|---|---|
+| Owner-comment snapshot | SUBMITTED | Snapshot SHA-256 is recorded for source-body capture; the source must be re-fetched before acceptance. |
+| Submission / technical verification | SUBMITTED / TECHNICALLY CHECKED | Independent human hash verification remains pending. |
+| Human evidence-review decision | AI PRE-REVIEW: REQUIRE CHANGES / HUMAN: UNSIGNED / PENDING | No human acceptance or human signature is asserted. |
+
+The index, snapshot and review-form locations are part of the evidence package record, but their existence alone does not satisfy EV-PM-02-01, EV-PM-02-03 or close PM-02.
