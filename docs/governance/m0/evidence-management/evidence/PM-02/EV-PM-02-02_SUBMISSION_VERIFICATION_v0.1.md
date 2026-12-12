@@ -1,6 +1,6 @@
 # EV-PM-02-02 — Attestation Submission & Technical Provenance Review v0.1
 
-**Status:** SUBMITTED / TECHNICALLY CHECKED / HUMAN EVIDENCE DECISION RECORDED SEPARATELY (APPROVED, CONDITIONAL; see decision form)
+**Status:** SUBMITTED / TECHNICALLY CHECKED / HUMAN EVIDENCE DECISION RECORDED SEPARATELY (APPROVED, CONDITIONAL; independent hash re-check PASSED 2026-12-13; see decision form)
 **Finding:** PM-02 (BLOCKER, remains OPEN) | **M0:** NO-GO | **M1:** NOT AUTHORIZED
 **Prepared by:** ChatGPT, AI-assisted technical evidence registrar (not an independent human reviewer)
 **Scope:** Owner's conflict-of-interest and authority/permissions working-procedure attestation only.
@@ -58,7 +58,7 @@ Fetch the actual Git blob bytes, not a re-formatted copy, and recompute SHA-256;
 python -c "import subprocess,hashlib; p='docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md'; b=subprocess.check_output(['git','show','HEAD:'+p]); print(len(b),hashlib.sha256(b).hexdigest())"
 ```
 
-Expected: `6065 528E73A0C156EEFECA4F6512E985B2833761A5A2F99998A5926E6E936FDD3F3E`if the captured snapshot is byte-identical to the source comment. Independently re-fetch the source comment and compare its `body` text and `updated_at` timestamp; if changed, create a new evidence revision.
+Expected: `6065 528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e` if the captured snapshot is byte-identical to the source comment. Independently re-fetch the source comment and compare its `body` text and `updated_at` timestamp; if changed, create a new evidence revision.
 
 The human reviewer must inspect the actual permission/conflict matrix, evidence scope and any applicable independent specialist requirement. Complete the [separate decision record](EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md) only after review.
 

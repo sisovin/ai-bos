@@ -1,7 +1,7 @@
 # EV-PM-02-02 — Separate Human Evidence-Review Decision v0.1
 
 **Evidence ID:** `EV-PM-02-02`
-**Status:** AI TECHNICAL PRE-REVIEW: REQUIRE CHANGES / HUMAN DECISION: APPROVED FOR EV-PM-02-02 ONLY (CONDITIONAL) / SIGNED BY PROJECT OWNER / INDEPENDENT HASH RE-CHECK REQUIRED
+**Status:** AI TECHNICAL PRE-REVIEW: REQUIRE CHANGES / HUMAN DECISION: APPROVED FOR EV-PM-02-02 ONLY (CONDITIONAL) / SIGNED BY PROJECT OWNER / INDEPENDENT HASH RE-CHECK PASSED 2026-12-13 / REVIEW CHECKLIST ITEMS 1, 3, 4 UNCONFIRMED
 **Scope:** Submitted owner Conflict-of-Interest Attestation and linked Permission/SoD Matrix, **not** PM-02 closure, M0 GO or M1 authorization.
 
 ## 1. Exact reviewed evidence
@@ -17,7 +17,7 @@
 ## 2. Required reviewer work before decision
 
 - [ ] Re-fetch original comment, compare current edit timestamp and body digest to the captured submission.
-- [ ] Recompute snapshot SHA-256 and byte length with an independent tool.
+- [x] Recompute snapshot SHA-256 and byte length with an independent tool. *(Owner re-check 2026-12-13; see hash re-check record in section 3.)*
 - [ ] Review source permission matrix and authority limits; identify the exact commit(s) reviewed.
 - [ ] Examine content for actual conflicts, unresolved independent-assurance obligations, unauthorized disclosure and false claims.
 - [ ] Identify reviewer name, role, actual authority, self-review overlap, qualifications and any required independent specialist reviewer.
@@ -36,7 +36,8 @@ I am authorized to make project governance decisions within the documented proje
 **Independent specialist reviewer (if required):** NOT VERIFIED
 **Reviewed commit + document versions:** 41a1a4a72088f9df6541d3532b8d462aed20be41
 **Hash-check command, actual result, reviewer and time:** 28e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e (bytes: 6065); reviewer: Chieng Sisovin; executed at 2026-12-12T23:14:52+07:00 (ICT).
-**Registrar discrepancy note (AI-added 2026-12-13; not part of the human record, human value above left unchanged):** The recorded value `28e73a0c…` does not match the captured snapshot SHA-256 `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e` (leading `5` missing), and no command is recorded. The independent hash check is therefore **not yet satisfied**. The human reviewer must re-run it and record the exact command, output, byte length and time. Section 2 checklist items also remain unticked.
+**Registrar discrepancy note (AI-added 2026-12-13; not part of the human record, human value above left unchanged):** The value above, `28e73a0c…`, does not match the captured snapshot SHA-256 (leading `5` missing), and no command was recorded. **Resolved** by the hash re-check below, which supersedes it.
+**Independent hash re-check (performed by the human reviewer; result reported by the reviewer and transcribed by the AI registrar on 2026-12-13):** Command: `Get-FileHash -Algorithm SHA256 docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md; (Get-Item <same path>).Length`. Output: SHA-256 `528E73A0C156EEFECA4F6512E985B2833761A5A2F99998A5926E6E936FDD3F3E`, Length `6065`. Reviewer: Chieng Sisovin. Date: 2026-12-13 (ICT); exact time not captured, because the command does not print one. **Result: PASSED.** This matches the captured SHA-256 `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e` (hex comparison ignores case) and the 6,065-byte length.
 **Decision rationale and any dissent:** PR M0.2.1: PM-02 sole-owner authority and evidence-control review package #4 was successfully merged on 12 December 2026 at 13:26:05 UTC. This completed repository merge does not constitute formal PM-02 closure, M0 acceptance, M1 implementation authorization, or production deployment approval.
 **Conditions / residual risks / expiry:** PM-02 closure, M0 final acceptance, M1 implementation, and production deployment remain subject to their respective evidence-based verification and separate, explicit human authorization.
 **Personally authenticated decision URL / signed artifact:** [github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066)
