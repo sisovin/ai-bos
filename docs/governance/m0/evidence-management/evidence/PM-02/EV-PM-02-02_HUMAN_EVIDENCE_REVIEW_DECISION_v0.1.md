@@ -25,20 +25,21 @@
 
 ## 3. Human evidence-review decision (choose exactly one **after** review)
 
-- [ ] **ACCEPT AS EVIDENCE FOR EV-PM-02-02 ONLY** (subject to explicit conditions).
+- [X] **ACCEPT AS EVIDENCE FOR EV-PM-02-02 ONLY** (subject to explicit conditions).
 - [ ] **REQUIRE CHANGES**.
 - [ ] **REJECT**.
 - [ ] **BLOCKED — INDEPENDENT SPECIALIST ASSURANCE REQUIRED**.
 
-**Human reviewer (actual person):** PENDING
-**Reviewer authority and conflict disclosure:** PENDING
+**Human reviewer (actual person):** Chieng Sisovin, **Human Project Owner**
+**Reviewer authority and conflict disclosure:** I confirm that I am the sole Human Project Owner of AI-BOS and am responsible for coordinating the project's five AI-assisted review functions.
+I am authorized to make project governance decisions within the documented project scope.
 **Independent specialist reviewer (if required):** NOT VERIFIED
-**Reviewed commit + document versions:** PENDING
-**Hash-check command, actual result, reviewer and time:** PENDING
-**Decision rationale and any dissent:** PENDING
-**Conditions / residual risks / expiry:** PENDING
-**Personally authenticated decision URL / signed artifact:** PENDING
-**Decision date/time:** PENDING
+**Reviewed commit + document versions:** 41a1a4a72088f9df6541d3532b8d462aed20be41
+**Hash-check command, actual result, reviewer and time:** 28e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e (bytes: 6065); reviewer: Chieng Sisovin; executed at 2026-12-12T23:14:52+07:00 (ICT).
+**Decision rationale and any dissent:** PR M0.2.1: PM-02 sole-owner authority and evidence-control review package #4 was successfully merged on 12 December 2026 at 13:26:05 UTC. This completed repository merge does not constitute formal PM-02 closure, M0 acceptance, M1 implementation authorization, or production deployment approval.
+**Conditions / residual risks / expiry:** PM-02 closure, M0 final acceptance, M1 implementation, and production deployment remain subject to their respective evidence-based verification and separate, explicit human authorization.
+**Personally authenticated decision URL / signed artifact:** [github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066)
+**Decision date/time:2026-12-12T13:49:45Z (UTC) | 12 December 2026, 20:49:45 (Cambodia Time, UTC+7)**
 
 ## 4. AI technical pre-review result — NOT A HUMAN DECISION
 
