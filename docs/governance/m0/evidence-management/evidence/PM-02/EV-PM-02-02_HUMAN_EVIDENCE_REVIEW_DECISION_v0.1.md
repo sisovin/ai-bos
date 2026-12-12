@@ -23,6 +23,8 @@
 - [ ] Identify reviewer name, role, actual authority, self-review overlap, qualifications and any required independent specialist reviewer.
 - [ ] Document concerns, permitted scope and outstanding conditions.
 
+*AI-prepared technical evidence for items 1, 3 and 4 (2026-12-12T17:32:50Z):* [EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md](EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md). Every check in it matched. These items stay unticked until the human reviewer confirms them in a personally authenticated record.
+
 ## 3. Human evidence-review decision (choose exactly one **after** review)
 
 - [X] **ACCEPT AS EVIDENCE FOR EV-PM-02-02 ONLY** (subject to explicit conditions).

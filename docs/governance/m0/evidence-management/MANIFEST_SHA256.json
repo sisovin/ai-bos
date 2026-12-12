@@ -64,13 +64,18 @@
     },
     {
       "path": "evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
-      "sha256": "24be497715b94aaf486b0eb1927c5b46447247488f9c95f1fe24b7b18d84d9d4",
-      "size_bytes": 6851
+      "sha256": "32ad0e0f1628258191471500ea9806ca7da5db63c6a8ec49f65c16bd8f9799bf",
+      "size_bytes": 7156
     },
     {
       "path": "evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
       "sha256": "528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e",
       "size_bytes": 6065
+    },
+    {
+      "path": "evidence/PM-02/EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md",
+      "sha256": "d89fdf5f52d526d9c440b147409ac961b0ef12320186cf4bdb6200d58823ff4f",
+      "size_bytes": 6482
     },
     {
       "path": "evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
@@ -79,8 +84,8 @@
     },
     {
       "path": "evidence/PM-02/README.md",
-      "sha256": "1ffbc4ab5a6f396857734d8de3126f1efc9d74486b3bceb844f425dec8be4825",
-      "size_bytes": 4140
+      "sha256": "91e7c9781e081c66ee87ef22cf6e48987a5816fe517653b1fb77fd30724e2a9c",
+      "size_bytes": 4446
     },
     {
       "path": "evidence/SE-01/README.md",
@@ -185,8 +190,8 @@
   ],
   "coverage": {
     "scope": "All regular tracked files under evidence-management/ except MANIFEST_SHA256.json itself",
-    "actual_files_excluding_manifest": 33,
-    "manifest_entries": 33,
+    "actual_files_excluding_manifest": 34,
+    "manifest_entries": 34,
     "self_excluded": true
   }
 }

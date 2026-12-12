@@ -35,7 +35,7 @@
       "independent_hash_check_note": "Owner re-check 2026-12-13 (ICT, time not captured): Get-FileHash SHA256 = 528e73a0... (match), Length 6065 (match). Supersedes the earlier mistyped value 28e73a0c....",
       "human_decision": "APPROVED_CONDITIONAL",
       "human_decision_scope": "ACCEPT_AS_EVIDENCE_FOR_EV-PM-02-02_ONLY",
-      "human_decision_open_conditions": "Review checklist items 1 (source re-fetch/compare), 3 (permission matrix/authority review), 4 (content/conflict examination) not yet confirmed",
+      "human_decision_open_conditions": "Review checklist items 1, 3, 4: AI technical evidence prepared (review_checklist_technical_evidence); human confirmation via personally authenticated PR comment not yet recorded",
       "human_reviewer": "Chieng Sisovin (Project Owner; self-review, not independent)",
       "approval_reference": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md@aeda788635a3ee441673c9d656424abef5099ad7",
       "submission_reference": "https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066",
@@ -45,6 +45,7 @@
       "owner_scoped_decision": "APPROVED_AS_WORKING_GOVERNANCE_PROCEDURE_ONLY",
       "technical_verification_report": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
       "separate_human_review_request": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
+      "review_checklist_technical_evidence": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md",
       "source_document_versions": [
         {
           "path": "docs/governance/m0/m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",
