@@ -61,8 +61,8 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
-    "sha256": "1c598012b0cb0971738a5773f744f2b0932e5dbd46b4b44de8a38ee38641b5e4",
-    "bytes": 5696
+    "sha256": "f32792b8e4540bf2dc370adca45896e5131d3b33c598997142fb32defc538e31",
+    "bytes": 7230
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
@@ -101,7 +101,7 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "9a42520a0c21f1252a58a4488f0a7b8c89be418adfcab93c86846cbe3da5a60a",
+    "sha256": "ca41b95bd46e5975ecad9ef66d022766eadced439479eb82a5242d10e40f11d5",
     "bytes": 6623
   },
   {
