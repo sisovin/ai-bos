@@ -5,34 +5,9 @@
     "bytes": 39352
   },
   {
-    "path": "M0-AUDIT-REPORT_v0.4.md",
-    "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
-    "bytes": 9249
-  },
-  {
-    "path": "M0-GATE-ASSESSMENT.md",
-    "sha256": "f484d67cd7f73310d67d369ea6b72a9c6e4bb74f9d701ae5b568f9428421feb1",
-    "bytes": 3742
-  },
-  {
-    "path": "M0-MILESTONE.md",
-    "sha256": "3dbc8f0d67bc6ccceef07e4767d5f776561a70d22ff2e16cd597011b5d5fa6cb",
-    "bytes": 2935
-  },
-  {
-    "path": "M0-PACKAGE-CHANGELOG_v0.4.md",
-    "sha256": "637980cb6cdcb820bd2e4518b529834ff5cff0703b1bee5d37630bca1bbe476f",
-    "bytes": 2352
-  },
-  {
-    "path": "M0-REPOSITORY-INTEGRATION-NOTE_v0.4.md",
-    "sha256": "f94489ce7929fea3893a55150e1b1a9aebeb5a571b5e664265803b086c9c8e32",
-    "bytes": 2675
-  },
-  {
-    "path": "README.md",
-    "sha256": "1052ce359ac388a2127cf631d96a7e58cefc9ed4d3eca6a4148d54692389fca9",
-    "bytes": 4746
+    "path": "evidence-management/_SEED_REFERENCE.json",
+    "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
+    "bytes": 19609
   },
   {
     "path": "evidence-management/AI-BOS_M0_Audit_Report_v0.4.md",
@@ -53,26 +28,6 @@
     "path": "evidence-management/AI-BOS_M0_Merge_README_v0.4.md",
     "sha256": "9b37e011cc0a0c43cb685687c7c7a24149eadb6bcb86a4ff33a8803ac598d2aa",
     "bytes": 2258
-  },
-  {
-    "path": "evidence-management/M0-REMEDIATION-EVIDENCE-SOP_KH.md",
-    "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
-    "bytes": 10586
-  },
-  {
-    "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "34d392f48dfac8b7d1d05f684160fa04a8777d594812102c56db5de903c8cdb2",
-    "bytes": 6022
-  },
-  {
-    "path": "evidence-management/README.md",
-    "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
-    "bytes": 2235
-  },
-  {
-    "path": "evidence-management/_SEED_REFERENCE.json",
-    "sha256": "f8dbe77d3f4b089633e0d268106a449be47dffd33ec63f62d42c7c8ea8b29a89",
-    "bytes": 19609
   },
   {
     "path": "evidence-management/evidence/.gitkeep",
@@ -96,18 +51,18 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
-    "bytes": 2902,
-    "sha256": "8f9ab432cf22be659afe401bd39b324b653bff3570e82b88f623a8e90f094e22"
+    "sha256": "8f9ab432cf22be659afe401bd39b324b653bff3570e82b88f623a8e90f094e22",
+    "bytes": 2902
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
-    "bytes": 6065,
-    "sha256": "528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e"
+    "sha256": "528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e",
+    "bytes": 6065
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
-    "bytes": 5641,
-    "sha256": "344f03e3b3ba6eef3a8d2f977db3b4cf2551375d5c7ab2307d78143e6ce9f4be"
+    "sha256": "344f03e3b3ba6eef3a8d2f977db3b4cf2551375d5c7ab2307d78143e6ce9f4be",
+    "bytes": 5641
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
@@ -138,6 +93,21 @@
     "path": "evidence-management/governance/M0-FINAL-GATE-DECISION.md",
     "sha256": "9c05c957c4d84cee82b93bc4c9f44732a080fec7e85c7076bcdd890a6283f5e5",
     "bytes": 2040
+  },
+  {
+    "path": "evidence-management/M0-REMEDIATION-EVIDENCE-SOP_KH.md",
+    "sha256": "bf2258f79928eeefa87de0f3c3aef601adef9660b583aadddcc47aabca1b29c0",
+    "bytes": 10586
+  },
+  {
+    "path": "evidence-management/MANIFEST_SHA256.json",
+    "sha256": "34d392f48dfac8b7d1d05f684160fa04a8777d594812102c56db5de903c8cdb2",
+    "bytes": 6022
+  },
+  {
+    "path": "evidence-management/README.md",
+    "sha256": "725202f178422a7ceb7fc06411bf58bc7917bc87eb6ecafeffd7c6407f6031d9",
+    "bytes": 2235
   },
   {
     "path": "evidence-management/source/.gitkeep",
@@ -240,6 +210,31 @@
     "bytes": 3187
   },
   {
+    "path": "M0-AUDIT-REPORT_v0.4.md",
+    "sha256": "539f331357b2992b25fd17fac566a8071828bfa5e8dbbef2bf2f29d5e5215ec5",
+    "bytes": 9249
+  },
+  {
+    "path": "M0-GATE-ASSESSMENT.md",
+    "sha256": "f484d67cd7f73310d67d369ea6b72a9c6e4bb74f9d701ae5b568f9428421feb1",
+    "bytes": 3742
+  },
+  {
+    "path": "M0-MILESTONE.md",
+    "sha256": "3dbc8f0d67bc6ccceef07e4767d5f776561a70d22ff2e16cd597011b5d5fa6cb",
+    "bytes": 2935
+  },
+  {
+    "path": "M0-PACKAGE-CHANGELOG_v0.4.md",
+    "sha256": "637980cb6cdcb820bd2e4518b529834ff5cff0703b1bee5d37630bca1bbe476f",
+    "bytes": 2352
+  },
+  {
+    "path": "M0-REPOSITORY-INTEGRATION-NOTE_v0.4.md",
+    "sha256": "f94489ce7929fea3893a55150e1b1a9aebeb5a571b5e664265803b086c9c8e32",
+    "bytes": 2675
+  },
+  {
     "path": "proposals/AI-BOS_Multi-AI_Collaboration_Governance_Framework_v1.0.md",
     "sha256": "2b549dc375816a703ca30c88514edfd21de4b751f8f8275411e14eaf4f816d89",
     "bytes": 33343
@@ -273,11 +268,6 @@
     "path": "proposals/README.md",
     "sha256": "72e3963daa7fb0bb75ba3f3ca695747d90e66d41b4c9ee8f776d2388c2e177f5",
     "bytes": 2925
-  },
-  {
-    "path": "rc2/README.md",
-    "sha256": "e623eb1f76c038d0b04cdedef086882e19e66e3160c861dad5c864c629b9b51e",
-    "bytes": 523
   },
   {
     "path": "rc2/docs/01-PRD.md",
@@ -368,5 +358,15 @@
     "path": "rc2/docs/18-PROJECT-OWNER-ACKNOWLEDGEMENT.md",
     "sha256": "bcbb24a61de489f95db762173b1ea7d1ccf68360c554b820f020b05377f05ba7",
     "bytes": 3265
+  },
+  {
+    "path": "rc2/README.md",
+    "sha256": "e623eb1f76c038d0b04cdedef086882e19e66e3160c861dad5c864c629b9b51e",
+    "bytes": 523
+  },
+  {
+    "path": "README.md",
+    "sha256": "1052ce359ac388a2127cf631d96a7e58cefc9ed4d3eca6a4148d54692389fca9",
+    "bytes": 4746
   }
 ]
