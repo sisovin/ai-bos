@@ -1,8 +1,15 @@
 # AI-BOS M0.2.1 — PM-02 Single-Owner Authority & Evidence Controls
 
-**Prepared:** 2026-12-10 | **Human owner:** Chieng Sisovin  
+**Prepared:** 2026-12-10 (updated: 2026-12-12 execution-order record) | **Human owner:** Chieng Sisovin  
 **Finding:** `PM-02`, BLOCKER, **OPEN** | **Gate:** M0 NO-GO  
 **Scope:** Owner-authority preparation, evidence controls and workstream readiness. No independent sign-offs or real implementation tests are represented.
+
+## 2026-12-12 owner-approved sequencing record (AI-relayed)
+
+- The Project Owner approved the **M0.2 execution order as a working governance procedure**.
+- This approval does **not** close PM-02, merge PR #4, approve M0, authorize M1, or replace authenticated human GitHub attestation artifacts.
+- Required immediate next action remains: owner submits authenticated PM-02 authority/conflict attestation tied to PR #4 reviewed head `be92d59f8a45e002a18056d979de848513ba88a5`.
+- See the full execution order table in [M0-2 workstream handoffs](M0-2_WORKSTREAM_HANDOFFS_v0.1.md).
 
 ## Review package index
 
