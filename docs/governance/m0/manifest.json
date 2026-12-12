@@ -50,9 +50,14 @@
     "bytes": 715
   },
   {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_DECISION_COMMENT_SNAPSHOT_v0.1.md",
+    "sha256": "5a1be092f70d67c7065a8ed26431e3c7a93466d4985cb291edb0ad871c090f7f",
+    "bytes": 1517
+  },
+  {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
-    "sha256": "32ad0e0f1628258191471500ea9806ca7da5db63c6a8ec49f65c16bd8f9799bf",
-    "bytes": 7156
+    "sha256": "99274c51a61b63e3943049cea5f43c4c4eaa6201a27f65b6f4f9e65f6c5e0494",
+    "bytes": 8907
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
@@ -61,18 +66,18 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md",
-    "sha256": "d89fdf5f52d526d9c440b147409ac961b0ef12320186cf4bdb6200d58823ff4f",
-    "bytes": 6482
+    "sha256": "b984d8a254c2e18d797c850862b48c9e6cff6edfc14b7681be6169abdffed56f",
+    "bytes": 6721
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
-    "sha256": "a3670be32fea3a6513f8f5a81385958670e6352d39bcfd30f18aea15c58c4a58",
-    "bytes": 7276
+    "sha256": "055a4601cc31b0aae0f8d241589fb547f558f018fdcb7fbd8b9d7cda456bb2f4",
+    "bytes": 7267
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
-    "sha256": "91e7c9781e081c66ee87ef22cf6e48987a5816fe517653b1fb77fd30724e2a9c",
-    "bytes": 4446
+    "sha256": "63fc3f1a1096455131f24d8eb390a91893f534b246f567a4c87bc9021048c291",
+    "bytes": 4795
   },
   {
     "path": "evidence-management/evidence/SE-01/README.md",
@@ -106,8 +111,8 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "106fe202046ed25f8d757a226a6b6e31a4dc0de845f636bffb789d175f04f8f6",
-    "bytes": 6823
+    "sha256": "c1c98e7520b2dc4719f2e3c5121909f947b02896d2f9dbc7ef36905b09620c80",
+    "bytes": 7029
   },
   {
     "path": "evidence-management/README.md",
@@ -196,8 +201,8 @@
   },
   {
     "path": "m0-2/pm-02/PM-02_EVIDENCE_INDEX_v0.1.json",
-    "sha256": "390f4cde2f1dc8d1e23e8c8f111e89f4aee8986b9850ca925a0c2694a5a80775",
-    "bytes": 4458
+    "sha256": "3f7d9b511cb036973fa3cf6cd885dc42e32f823b36033e618b4ddcd5c01b76e8",
+    "bytes": 4916
   },
   {
     "path": "m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",

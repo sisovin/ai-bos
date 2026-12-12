@@ -5,6 +5,7 @@
 **Prepared at:** 2026-12-12T17:32:50Z (UTC) | 13 December 2026, 00:32:50 (Cambodia Time, UTC+7)
 **Repository state examined:** branch `governance/pm02-ev02-submission-20261212` at `d53af1326610c953d9cd5275511404c3a6372d76`
 **Status:** TECHNICAL EVIDENCE FOR HUMAN REVIEW. This record does **not** tick any checklist item, approve evidence or close PM-02. Checklist items 1, 3 and 4 are satisfied only when the human reviewer confirms this evidence in a personally authenticated record.
+**Human confirmation:** [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610) by `sisovin` (OWNER), 2026-12-12T17:50:24Z, SHA-256 `5a1be092f70d67c7065a8ed26431e3c7a93466d4985cb291edb0ad871c090f7f`.
 
 ## Item 1 — Re-fetch the source comment and compare it to the capture
 

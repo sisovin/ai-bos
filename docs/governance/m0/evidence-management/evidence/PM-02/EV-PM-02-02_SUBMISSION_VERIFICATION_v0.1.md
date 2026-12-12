@@ -1,6 +1,6 @@
 # EV-PM-02-02 — Attestation Submission & Technical Provenance Review v0.1
 
-**Status:** SUBMITTED / TECHNICALLY CHECKED / HUMAN EVIDENCE DECISION RECORDED SEPARATELY (APPROVED, CONDITIONAL; independent hash re-check PASSED 2026-12-13; see decision form)
+**Status:** SUBMITTED / TECHNICALLY CHECKED / HUMAN EVIDENCE DECISION RECORDED SEPARATELY (HUMAN_ACCEPTED for EV-PM-02-02 only, 2026-12-12T17:50:24Z; see decision form)
 **Finding:** PM-02 (BLOCKER, remains OPEN) | **M0:** NO-GO | **M1:** NOT AUTHORIZED
 **Prepared by:** ChatGPT, AI-assisted technical evidence registrar (not an independent human reviewer)
 **Scope:** Owner's conflict-of-interest and authority/permissions working-procedure attestation only.

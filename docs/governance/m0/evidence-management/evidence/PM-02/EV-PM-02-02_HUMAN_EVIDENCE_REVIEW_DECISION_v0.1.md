@@ -1,7 +1,7 @@
 # EV-PM-02-02 — Separate Human Evidence-Review Decision v0.1
 
 **Evidence ID:** `EV-PM-02-02`
-**Status:** AI TECHNICAL PRE-REVIEW: REQUIRE CHANGES / HUMAN DECISION: APPROVED FOR EV-PM-02-02 ONLY (CONDITIONAL) / SIGNED BY PROJECT OWNER / INDEPENDENT HASH RE-CHECK PASSED 2026-12-13 / REVIEW CHECKLIST ITEMS 1, 3, 4 UNCONFIRMED
+**Status:** AI TECHNICAL PRE-REVIEW: REQUIRE CHANGES (addressed) / HUMAN DECISION: ACCEPTED AS EVIDENCE FOR EV-PM-02-02 ONLY (`HUMAN_ACCEPTED`) / AUTHENTICATED VIA OWNER PR COMMENT 2026-12-12T17:50:24Z / INDEPENDENT HASH RE-CHECK PASSED
 **Scope:** Submitted owner Conflict-of-Interest Attestation and linked Permission/SoD Matrix, **not** PM-02 closure, M0 GO or M1 authorization.
 
 ## 1. Exact reviewed evidence
@@ -16,14 +16,14 @@
 
 ## 2. Required reviewer work before decision
 
-- [ ] Re-fetch original comment, compare current edit timestamp and body digest to the captured submission.
+- [x] Re-fetch original comment, compare current edit timestamp and body digest to the captured submission. *(Confirmed by the human reviewer in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), 2026-12-12T17:50:24Z.)*
 - [x] Recompute snapshot SHA-256 and byte length with an independent tool. *(Owner re-check 2026-12-13; see hash re-check record in section 3.)*
-- [ ] Review source permission matrix and authority limits; identify the exact commit(s) reviewed.
-- [ ] Examine content for actual conflicts, unresolved independent-assurance obligations, unauthorized disclosure and false claims.
-- [ ] Identify reviewer name, role, actual authority, self-review overlap, qualifications and any required independent specialist reviewer.
-- [ ] Document concerns, permitted scope and outstanding conditions.
+- [x] Review source permission matrix and authority limits; identify the exact commit(s) reviewed. *(Confirmed by the human reviewer in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), 2026-12-12T17:50:24Z.)*
+- [x] Examine content for actual conflicts, unresolved independent-assurance obligations, unauthorized disclosure and false claims. *(Confirmed by the human reviewer in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), 2026-12-12T17:50:24Z.)*
+- [x] Identify reviewer name, role, actual authority, self-review overlap, qualifications and any required independent specialist reviewer. *(Confirmed by the human reviewer in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), 2026-12-12T17:50:24Z.)*
+- [x] Document concerns, permitted scope and outstanding conditions. *(Confirmed by the human reviewer in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), 2026-12-12T17:50:24Z.)*
 
-*AI-prepared technical evidence for items 1, 3 and 4 (2026-12-12T17:32:50Z):* [EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md](EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md). Every check in it matched. These items stay unticked until the human reviewer confirms them in a personally authenticated record.
+*AI-prepared technical evidence for items 1, 3 and 4 (2026-12-12T17:32:50Z):* [EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md](EV-PM-02-02_REVIEW_CHECKLIST_EVIDENCE_v0.1.md). Every check in it matched. The human reviewer confirmed these items in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610).
 
 ## 3. Human evidence-review decision (choose exactly one **after** review)
 
@@ -44,6 +44,7 @@ I am authorized to make project governance decisions within the documented proje
 **Conditions / residual risks / expiry:** PM-02 closure, M0 final acceptance, M1 implementation, and production deployment remain subject to their respective evidence-based verification and separate, explicit human authorization.
 **Personally authenticated decision URL / signed artifact:** [github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066)
 **Decision date/time:2026-12-12T13:49:45Z (UTC) | 12 December 2026, 20:49:45 (Cambodia Time, UTC+7)**
+**Authenticated review-decision record (posted personally by the human reviewer; reference transcribed by the AI registrar):** [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610). Author `sisovin` (`author_association: OWNER`), created `2026-12-12T17:50:24Z` (13 December 2026, 00:50:24 Cambodia Time), not edited at capture (`updated_at` = created). Body: 1,517 UTF-8 bytes, SHA-256 `5a1be092f70d67c7065a8ed26431e3c7a93466d4985cb291edb0ad871c090f7f`. Exact snapshot: [EV-PM-02-02_HUMAN_DECISION_COMMENT_SNAPSHOT_v0.1.md](EV-PM-02-02_HUMAN_DECISION_COMMENT_SNAPSHOT_v0.1.md). It confirms checklist items 1–6, states that independent specialist review is not required for EV-PM-02-02 but remains required where applicable for F2, F3 and F4, and records the decision **ACCEPT AS EVIDENCE FOR EV-PM-02-02 ONLY**. Condition: v0.2 revision of Matrix section 5 and Register section 6.
 
 ## 4. AI technical pre-review result — NOT A HUMAN DECISION
 
