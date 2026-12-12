@@ -8,23 +8,25 @@ Evidence IDs ដែលត្រូវការសម្រាប់ PM-02:
 - `EV-PM-02-02` — កំណត់សិទ្ធិការសម្រេច និងការប្រកាស Conflict of Interest
 - `EV-PM-02-03` — កំណត់ត្រាអនុម័តឯកសារតាមក្រុមអ្នកពិនិត្យ
 
-**ស្ថានភាព៖ EV-PM-02-02 SUBMITTED (កំណត់ត្រាប្រកាសរបស់ម្ចាស់គម្រោង); HUMAN EVIDENCE REVIEW PENDING។ EV-PM-02-01 នៅ DRAFT និង EV-PM-02-03 នៅ MISSING។ PM-02 នៅ OPEN / M0 NO-GO / M1 NOT AUTHORIZED។**
+**ស្ថានភាព៖ EV-PM-02-02 SUBMITTED ដោយ Chieng Sisovin (ម្ចាស់គម្រោង); HUMAN DECISION APPROVED សម្រាប់តែ EV-PM-02-02 (មានលក្ខខណ្ឌ — ត្រូវធ្វើ Independent Hash Check ឡើងវិញ)។ EV-PM-02-01 នៅ DRAFT និង EV-PM-02-03 នៅ MISSING។ PM-02 នៅ OPEN / M0 NO-GO / M1 NOT AUTHORIZED។**
 
 ## EV-PM-02-02 — Authenticated owner-comment submission (2026-12-12)
 
 - [Original personally submitted GitHub comment](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066) (as reported by the Project Owner; authored on GitHub under `sisovin`).
 - [Captured exact comment snapshot](EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md), SHA-256: `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e`.
 - [Source and document-hash technical verification](EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md).
-- [Separate human evidence-review decision form](EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md), with **AI technical pre-review: REQUIRE CHANGES** and **human decision: SIGNED / APPROVED**.
+- [Separate human evidence-review decision form](EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md), with **AI technical pre-review: REQUIRE CHANGES** and **human decision: APPROVED FOR EV-PM-02-02 ONLY (CONDITIONAL)**.
 
-**Scope:** Owner has approved a working governance procedure, not this evidence item's formal human acceptance or the milestone gate. The comment may be edited, so any future source edit requires SHA-256 recapture and revision. No independent qualified human assessment is asserted.
+**Scope:** The source comment approved a working governance procedure only. The separate owner-signed decision accepts this item as evidence for EV-PM-02-02 only. It does not close PM-02 or change the milestone gate. The reviewer is the Project Owner (self-review disclosed), and no independent qualified human assessment is asserted. The comment may be edited, so any future source edit requires SHA-256 recapture and revision.
+
+**Open condition:** The hash recorded in the decision form (`28e73a0c…`) does not match the captured SHA-256 (`528e73a0…`), and no command is recorded. The human reviewer must re-run the independent hash check and record the command and its exact output before EV-PM-02-02 can be treated as `HUMAN_ACCEPTED`.
 
 ## Evidence metadata
 
 | Artifact                            | State                                                     | SHA-256 verification                                                                                   |
 | ----------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
 | Owner-comment snapshot              | SUBMITTED                                                 | Snapshot SHA-256 is recorded for source-body capture; the source must be re-fetched before acceptance. |
-| Submission / technical verification | SUBMITTED / TECHNICALLY CHECKED                           | Independent human hash verification remains pending.                                                   |
-| Human evidence-review decision      | AI PRE-REVIEW: REQUIRE CHANGES / HUMAN: SIGNED / APPROVED | Human acceptance or human signature is asserted.                                                       |
+| Submission / technical verification | SUBMITTED / TECHNICALLY CHECKED                           | Independent human hash check recorded with a discrepancy; re-run required.                             |
+| Human evidence-review decision      | AI PRE-REVIEW: REQUIRE CHANGES / HUMAN: APPROVED (COND.)  | Owner-signed acceptance for EV-PM-02-02 only; conditions are in the decision form.                     |
 
 The index, snapshot and review-form locations are part of the evidence package record, but their existence alone does not satisfy EV-PM-02-01, EV-PM-02-03 or close PM-02.

@@ -51,8 +51,8 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
-    "sha256": "bdea2679aa4fc0b33d3a08874774f2733fee923c33b89d3250363c3615c9c092",
-    "bytes": 5527
+    "sha256": "93e6312352dcad284a70dea3f43e8dcbfa96a185a2b9a537fb3d8a65c281a8de",
+    "bytes": 6226
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
@@ -61,13 +61,13 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_SUBMISSION_VERIFICATION_v0.1.md",
-    "sha256": "344f03e3b3ba6eef3a8d2f977db3b4cf2551375d5c7ab2307d78143e6ce9f4be",
-    "bytes": 5641
+    "sha256": "1c598012b0cb0971738a5773f744f2b0932e5dbd46b4b44de8a38ee38641b5e4",
+    "bytes": 5696
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
-    "sha256": "d09661c3893345405e3145d10dced54e4708d3ff4eb68cdd637374ad10161d01",
-    "bytes": 3311
+    "sha256": "be5c02b69087578bd29d4cf26e02a571dddaf687582a3682ba29974aadc9e1e5",
+    "bytes": 3909
   },
   {
     "path": "evidence-management/evidence/SE-01/README.md",
@@ -101,7 +101,7 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "e9aad05c4de1c3e3b646334e1dd3a88a6dee78b9c883d1806010f6de84b17856",
+    "sha256": "9a42520a0c21f1252a58a4488f0a7b8c89be418adfcab93c86846cbe3da5a60a",
     "bytes": 6623
   },
   {
@@ -191,8 +191,8 @@
   },
   {
     "path": "m0-2/pm-02/PM-02_EVIDENCE_INDEX_v0.1.json",
-    "sha256": "4a48eb4eca5b18944c716fb25101044f000fb6f9df2996e37530f7002720ccb1",
-    "bytes": 3544
+    "sha256": "3b168627d1c9c2b194eb0b103835b1ef72d87da729635635e01b4e33bc732339",
+    "bytes": 4040
   },
   {
     "path": "m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",

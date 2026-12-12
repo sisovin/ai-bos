@@ -1,7 +1,7 @@
 # EV-PM-02-02 — Separate Human Evidence-Review Decision v0.1
 
 **Evidence ID:** `EV-PM-02-02`
-**Status:** AI TECHNICAL PRE-REVIEW COMPLETE / HUMAN DECISION APPROVED / HUMAN-SIGNED /  AN EVIDENCE-ACCEPTANCE VERDICT
+**Status:** AI TECHNICAL PRE-REVIEW: REQUIRE CHANGES / HUMAN DECISION: APPROVED FOR EV-PM-02-02 ONLY (CONDITIONAL) / SIGNED BY PROJECT OWNER / INDEPENDENT HASH RE-CHECK REQUIRED
 **Scope:** Submitted owner Conflict-of-Interest Attestation and linked Permission/SoD Matrix, **not** PM-02 closure, M0 GO or M1 authorization.
 
 ## 1. Exact reviewed evidence
@@ -36,6 +36,7 @@ I am authorized to make project governance decisions within the documented proje
 **Independent specialist reviewer (if required):** NOT VERIFIED
 **Reviewed commit + document versions:** 41a1a4a72088f9df6541d3532b8d462aed20be41
 **Hash-check command, actual result, reviewer and time:** 28e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e (bytes: 6065); reviewer: Chieng Sisovin; executed at 2026-12-12T23:14:52+07:00 (ICT).
+**Registrar discrepancy note (AI-added 2026-12-13; not part of the human record, human value above left unchanged):** The recorded value `28e73a0c…` does not match the captured snapshot SHA-256 `528e73a0c156eefeca4f6512e985b2833761a5a2f99998a5926e6e936fdd3f3e` (leading `5` missing), and no command is recorded. The independent hash check is therefore **not yet satisfied**. The human reviewer must re-run it and record the exact command, output, byte length and time. Section 2 checklist items also remain unticked.
 **Decision rationale and any dissent:** PR M0.2.1: PM-02 sole-owner authority and evidence-control review package #4 was successfully merged on 12 December 2026 at 13:26:05 UTC. This completed repository merge does not constitute formal PM-02 closure, M0 acceptance, M1 implementation authorization, or production deployment approval.
 **Conditions / residual risks / expiry:** PM-02 closure, M0 final acceptance, M1 implementation, and production deployment remain subject to their respective evidence-based verification and separate, explicit human authorization.
 **Personally authenticated decision URL / signed artifact:** [github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066](https://github.com/sisovin/ai-bos/pull/4#issuecomment-7652723066)
@@ -60,8 +61,8 @@ I am authorized to make project governance decisions within the documented proje
 - The reviewer must provide an authenticated decision reference or signed artifact.
 - If independent specialist assurance is determined to be required, the reviewer must remain separate from the project owner and identify the qualified specialist.
 
-This AI technical pre-review does **not** constitute a human review, professional certification or evidence acceptance. The blank human-choice section above remains for the actual human reviewer.
+This AI technical pre-review does **not** constitute a human review, professional certification or evidence acceptance. The human-choice section above was completed separately by the Project Owner (commit `aeda788`).
 
 ## 5. Non-authorization reminder
 
-This blank form is an AI-prepared **review request**, not a decision. The project owner must submit the applicable review decision personally on the relevant PR or via a verifiable signed record. If independence is mandated, a separate qualified human review must occur first. Acceptance of `EV-PM-02-02` alone does not close PM-02. `PM-02 OPEN / M0 NO-GO / M1 NOT AUTHORIZED`.
+This form was AI-prepared as a **review request**. The decision in section 3 was entered by the Project Owner, and the AI-prepared sections are not part of that decision. The project owner must submit the applicable review decision personally on the relevant PR or via a verifiable signed record. If independence is mandated, a separate qualified human review must occur first. Acceptance of `EV-PM-02-02` alone does not close PM-02. `PM-02 OPEN / M0 NO-GO / M1 NOT AUTHORIZED`.
