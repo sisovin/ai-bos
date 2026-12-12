@@ -66,8 +66,8 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
-    "sha256": "5bac03b553e2908e49627eead75c5899b7a0ad7b071227b72405034980fe6f0b",
-    "bytes": 3341
+    "sha256": "d09661c3893345405e3145d10dced54e4708d3ff4eb68cdd637374ad10161d01",
+    "bytes": 3311
   },
   {
     "path": "evidence-management/evidence/SE-01/README.md",
@@ -101,8 +101,8 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "6cc5a971c5deeca4e90c099cdae40fcead18ee60e7b9decd4d10094f0223eb0e",
-    "bytes": 6815
+    "sha256": "e9aad05c4de1c3e3b646334e1dd3a88a6dee78b9c883d1806010f6de84b17856",
+    "bytes": 6623
   },
   {
     "path": "evidence-management/README.md",
