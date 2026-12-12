@@ -4,7 +4,25 @@
 **Project Owner:** Chieng Sisovin | **Status:** PLANNED REVIEWS, NOT IMPLEMENTED  
 **Scope:** Source-backed design and evidence preparation only. **M0 remains NO-GO / M1 unauthorized.**
 
-## 1. Sequence and parallelism
+## 1. Owner-approved execution order (2026-12-12)
+
+**Authorization source:** AI-relayed owner decision (Chieng Sisovin) captured on 2026-12-12 for execution sequencing. This is **not** a substitute for authenticated GitHub human signature artifacts required by PM-02 closure evidence.
+
+| Order | Execution step | Required evidence before completion | Tracking | Current status |
+|---|---|---|---|---|
+| 1 | PM-02 — single-owner authority and evidence controls | Authenticated owner authority/conflict attestation and `EV-PM-02-01..03` evidence, including five function-specific human decisions bound to reviewed hashes | [PR #4](https://github.com/sisovin/ai-bos/pull/4) | **IN PROGRESS / NOT CLOSED** |
+| 2 | AR-01 — canonical multi-tenant architecture | Owner-reviewed hierarchy, permissions/isolation decisions and `EV-AR-01-01..04` | [Issue #5](https://github.com/sisovin/ai-bos/issues/5) | OPEN |
+| 3 | SE-01 — security threat/risk register | 18/18 treatment records with named risk owners, mitigations, residual ratings, verification and human decisions | [Issue #6](https://github.com/sisovin/ai-bos/issues/6) | OPEN |
+| 4 | SE-04 — provider data egress/privacy | Classification and provider/legal/region/retention evidence, authorized recipients and deny-by-default for restricted data | [Issue #7](https://github.com/sisovin/ai-bos/issues/7) | OPEN |
+| 5 | DO-01 — healthcare/NGO reporting | Reviewed KPI dictionary with lineage, unit semantics, missingness policy and independently checked synthetic golden data | [Issue #8](https://github.com/sisovin/ai-bos/issues/8) | OPEN |
+| 6 | KH-01 — Khmer-first localization | Owner-reviewed glossary, locale conventions and rendering/UAT evidence | [Issue #9](https://github.com/sisovin/ai-bos/issues/9) | OPEN |
+| 7 | Resolve remaining findings | 11 HIGH + 8 MEDIUM disposition records with closure evidence or permitted, human-approved, dated deferrals linked to original IDs | [Issue #2](https://github.com/sisovin/ai-bos/issues/2) | 19 OPEN |
+| 8 | M0 final acceptance gate | `M0-AC-001..019` evidence + final human `M0-AC-020` GO/CONDITIONAL GO/NO-GO artifact and verified hash | [`M0-FINAL-GATE-DECISION.md`](../../evidence-management/governance/M0-FINAL-GATE-DECISION.md) | NO-GO |
+
+**Immediate next action:** owner submits an authenticated GitHub PM-02 authority/conflict attestation referencing PR #4 reviewed head `be92d59f8a45e002a18056d979de848513ba88a5`.  
+**Boundary:** PR #4 is OPEN/UNMERGED; PM-02 remains OPEN; M0 remains NO-GO; M1 is not authorized.
+
+## 1.1 Sequencing and permitted parallel draft preparation
 
 ```text
 PM-02 owner authority and conflict/independence review (first, remains OPEN)
@@ -20,7 +38,7 @@ PM-02 owner authority and conflict/independence review (first, remains OPEN)
       +--> five function-specific human decisions --> QA evidence gates --> owner final decision
 ```
 
-Preparation may proceed in parallel. **Formal approval of dependent decisions must await prerequisite design and evidence.** No provider calls, data imports, migrations or production deployment.
+Preparation may proceed in parallel for draft preparation only. **Formal approval of dependent decisions must await prerequisite design and evidence.** No provider calls, data imports, migrations or production deployment.
 
 ## 2. Architecture: AR-01 (BLOCKER)
 
