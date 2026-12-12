@@ -51,8 +51,8 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_EVIDENCE_REVIEW_DECISION_v0.1.md",
-    "sha256": "9e6ec45a34c355312d0c379ee47a45367458761727240d095c3f968970670d5e",
-    "bytes": 5600
+    "sha256": "bdea2679aa4fc0b33d3a08874774f2733fee923c33b89d3250363c3615c9c092",
+    "bytes": 5527
   },
   {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_OWNER_COMMENT_SNAPSHOT_v0.1.md",
@@ -101,8 +101,8 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "47743788c6857e09b0904fc9a42bca5a936922ac79ab10c7d0a2312469a665f9",
-    "bytes": 6815
+    "sha256": "43f3c8f82a166cf019bacd621c192ee774d2eccae125cc7f6b7ba437a3c55c07",
+    "bytes": 6623
   },
   {
     "path": "evidence-management/README.md",

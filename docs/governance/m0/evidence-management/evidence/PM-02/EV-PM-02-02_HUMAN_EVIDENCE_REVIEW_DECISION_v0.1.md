@@ -1,7 +1,7 @@
 # EV-PM-02-02 — Separate Human Evidence-Review Decision v0.1
 
 **Evidence ID:** `EV-PM-02-02`
-**Status:** AI TECHNICAL PRE-REVIEW COMPLETE / HUMAN DECISION PENDING / NOT HUMAN-SIGNED / NOT AN EVIDENCE-ACCEPTANCE VERDICT
+**Status:** AI TECHNICAL PRE-REVIEW COMPLETE / HUMAN DECISION APPROVED / HUMAN-SIGNED /  AN EVIDENCE-ACCEPTANCE VERDICT
 **Scope:** Submitted owner Conflict-of-Interest Attestation and linked Permission/SoD Matrix, **not** PM-02 closure, M0 GO or M1 authorization.
 
 ## 1. Exact reviewed evidence
