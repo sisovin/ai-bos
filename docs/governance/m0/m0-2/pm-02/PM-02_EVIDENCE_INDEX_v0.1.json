@@ -1,0 +1,57 @@
+{
+  "schema_version": "aibos-m0.2-pm02-evidence-index-0.1",
+  "finding_id": "PM-02",
+  "finding_severity": "BLOCKER",
+  "source_issue": "https://github.com/sisovin/ai-bos/issues/2",
+  "project_owner": "Chieng Sisovin",
+  "human_reviewer_count": 1,
+  "review_function_count": 5,
+  "independent_qualified_reviewers_verified": 0,
+  "independence": "SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT",
+  "index_status": "DRAFT_FOR_REVIEW_NOT_EVIDENCE",
+  "finding_status": "OPEN",
+  "milestone_gate": "M0_NO_GO",
+  "executable_authorization": false,
+  "evidence": [
+    {
+      "id": "EV-PM-02-01",
+      "requirement": "Named reviewer roster and formal authority",
+      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
+      "status": "DRAFT",
+      "verified_artifact_uri": null,
+      "actual_sha256": null,
+      "independent_hash_check": "NOT_CHECKED",
+      "human_decision": "PENDING",
+      "approval_reference": null
+    },
+    {
+      "id": "EV-PM-02-02",
+      "requirement": "Approval/delegation and conflict-of-interest matrix",
+      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",
+      "status": "DRAFT",
+      "verified_artifact_uri": null,
+      "actual_sha256": null,
+      "independent_hash_check": "NOT_CHECKED",
+      "human_decision": "PENDING",
+      "approval_reference": null
+    },
+    {
+      "id": "EV-PM-02-03",
+      "requirement": "Individual F1–F5 reviewer decisions bound to artifact/version/hash",
+      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md",
+      "status": "MISSING",
+      "verified_artifact_uri": null,
+      "actual_sha256": null,
+      "independent_hash_check": "NOT_CHECKED",
+      "human_decision": "PENDING",
+      "approval_reference": null
+    }
+  ],
+  "safeguards": {
+    "no_automatic_approval": true,
+    "no_automatic_closure": true,
+    "no_generated_human_signatures": true,
+    "no_sensitive_provider_egress": true,
+    "independent_qualified_assurance_as_required": "BLOCKED_UNTIL_PROVIDED"
+  }
+}
