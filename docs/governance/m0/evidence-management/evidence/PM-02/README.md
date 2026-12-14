@@ -8,7 +8,7 @@ Evidence IDs ដែលត្រូវការសម្រាប់ PM-02:
 - `EV-PM-02-02` — កំណត់សិទ្ធិការសម្រេច និងការប្រកាស Conflict of Interest
 - `EV-PM-02-03` — កំណត់ត្រាអនុម័តឯកសារតាមក្រុមអ្នកពិនិត្យ
 
-**ស្ថានភាព៖ EV-PM-02-02 SUBMITTED ដោយ Chieng Sisovin (ម្ចាស់គម្រោង); HUMAN_ACCEPTED សម្រាប់តែ EV-PM-02-02 (ម្ចាស់គម្រោងបានបញ្ជាក់តាម PR #11 comment ថ្ងៃ 2026-12-12T17:50:24Z)។ EV-PM-02-01 នៅ PREPARED (Authority Register v0.2, រង់ចាំ owner attestation) និង EV-PM-02-03 នៅ PREPARED (ទម្រង់ F1–F5 មិនទាន់មានសេចក្តីសម្រេច)។ ម្ចាស់គម្រោងបានជ្រើស Option A ថ្ងៃ 2026-12-14: F1–F5 ទាំងអស់ត្រូវ APPROVE (មិនទាន់ authenticated)។ PM-02 នៅ OPEN / M0 NO-GO / M1 NOT AUTHORIZED។**
+**ស្ថានភាព៖ EV-PM-02-02 SUBMITTED ដោយ Chieng Sisovin (ម្ចាស់គម្រោង); HUMAN_ACCEPTED សម្រាប់តែ EV-PM-02-02 (ម្ចាស់គម្រោងបានបញ្ជាក់តាម PR #11 comment ថ្ងៃ 2026-12-12T17:50:24Z)។ EV-PM-02-01 HUMAN_ACCEPTED (Authority Register v0.2; PR #12 comment 7691846103, 2026-12-14T08:07:24Z)។ EV-PM-02-03 នៅ PREPARED (ទម្រង់ F1–F5 មិនទាន់មានសេចក្តីសម្រេច)។ Option A (F1–F5 ទាំងអស់ត្រូវ APPROVE) ត្រូវបានបញ្ជាក់ដោយ PR #12 comment 7691953858។ PM-02 នៅ OPEN / M0 NO-GO / M1 NOT AUTHORIZED។**
 
 ## EV-PM-02-02 — Authenticated owner-comment submission (2026-12-12)
 
@@ -26,6 +26,16 @@ Evidence IDs ដែលត្រូវការសម្រាប់ PM-02:
 **Human decision:** The reviewer confirmed checklist items 1–6 and recorded **ACCEPT AS EVIDENCE FOR EV-PM-02-02 ONLY** in [PR #11 comment 7656844610](https://github.com/sisovin/ai-bos/pull/11#issuecomment-7656844610), posted personally from `sisovin` (OWNER) at 2026-12-12T17:50:24Z. Independent specialist review is not required for EV-PM-02-02, but it remains required where applicable for F2, F3 and F4.
 
 **Follow-up condition:** Revise the preparation-time fields in Permission/SoD Matrix section 5 and Authority Register section 6 (v0.2).
+
+## EV-PM-02-01 — HUMAN_ACCEPTED (2026-12-14)
+
+- [Registration record](EV-PM-02-01_REGISTRATION_RECORD_v0.1.md): verification, transcribed decisions and registrar notes.
+- Canonical attestation: [PR #12 comment 7691846103](https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691846103), [snapshot](EV-PM-02-01_OWNER_ATTESTATION_SNAPSHOT_v0.1.md), SHA-256 `ec94258d07f6d19eb5790ee3cd0a774d3cb6d521e0a0214670a0fb062b332c07` (1,541 bytes).
+- Completion and Option A: [PR #12 comment 7691953858](https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691953858), [snapshot](EV-PM-02-01_COMPLETION_AND_OPTION_A_SNAPSHOT_v0.1.md), SHA-256 `34fe625cdfd51cfecdb3fa81b6904f681517a8c11250ea6ebade0291d9883278` (687 bytes).
+- Superseded reviews 6326469139 and 6326523599 are kept as snapshots for audit.
+- Attested artifact: Authority Register v0.2 at `b00f176`, SHA-256 `4daf2b67…a24cf`, 9,963 bytes. Owner-reported values match Git blob bytes.
+- EV-PM-02-02 follow-up condition: **closed** (Matrix v0.2 §5 accepted). **Open:** Matrix v0.2 effective date not selected by the owner.
+- Independent review: F1, F5 NOT REQUIRED; F2, F3, F4 REQUIRED, not appointed.
 
 ## EV-PM-02-01 and EV-PM-02-03 — preparation (2026-12-14, AI-prepared)
 

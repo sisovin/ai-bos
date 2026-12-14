@@ -17,7 +17,7 @@ Sections A and B contain facts the AI verified on 2026-12-14. Everything marked 
 | Author and reviewer same person? | Yes. The owner directed and reviewed the RC2 drafts. **OWNER:** correct if wrong. |
 | Structural independence | `SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT` |
 | Additional conflicts | None known beyond the structural conflict (PR #4 comment §2). **OWNER:** update if changed. |
-| Qualified independent review | Not stated as required (owner Item 5 named F2/F3/F4 only); owner may extend |
+| Qualified independent review | NOT REQUIRED (owner, [PR #12 comment 7691953858](https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691953858), Item 4) |
 | Independent reviewer identity / evidence | **OWNER** — or `BLOCKED_EXTERNAL_ASSURANCE_REQUIRED` |
 
 ## B. Exact reviewed scope
