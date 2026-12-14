@@ -250,9 +250,19 @@
     "bytes": 33343
   },
   {
+    "path": "proposals/AI-BOS_Multi-AI_Collaboration_Governance_Framework_v1.1_REVIEW_CANDIDATE.md",
+    "sha256": "9a5813b86f647e54ab74448debf620871c345fa43f1a8719f32340f092292d8e",
+    "bytes": 40559
+  },
+  {
     "path": "proposals/GOV-CHG-001_Single-Owner_AI-Assisted_Review_Amendment_v1.0.md",
     "sha256": "009f10d2e938e3385b89442eba2e73d4842a3dac9fb497b24987414bc8272ca4",
     "bytes": 4024
+  },
+  {
+    "path": "proposals/GOV-CHG-002_Claude_Technical_Lead_Solo_Owner_v0.1.md",
+    "sha256": "b6b9393ec41c508d71adf8697cfa3fedf9a9bbc0582ccb2259b48cb0d7289629",
+    "bytes": 10925
   },
   {
     "path": "proposals/GOV-DEC-001_Owner_Adoption_Record.md",
