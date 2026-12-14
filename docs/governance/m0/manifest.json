@@ -210,6 +210,26 @@
     "bytes": 2705
   },
   {
+    "path": "m0-2/f2-ar-01/F2_AR-01_AI_PRE-REVIEW_v0.1.md",
+    "sha256": "8b15187fd9e2738ccc70980c730e35a3eee5e1b0035ef8e0908a8707fd1ae4d6",
+    "bytes": 14333
+  },
+  {
+    "path": "m0-2/f2-ar-01/F2_AR-01_INDEPENDENT_REVIEWER_TOR_v0.1.md",
+    "sha256": "2d197655a4641b25f12bf17ee34918f7d00db506fa76052c8ef1a78435911d45",
+    "bytes": 7797
+  },
+  {
+    "path": "m0-2/f2-ar-01/F2_AR-01_OWNER_DECISIONS_v0.1.md",
+    "sha256": "0a4170df02afe89122774647ba7133963f106b999c467e2ed374534df3e4a322",
+    "bytes": 23389
+  },
+  {
+    "path": "m0-2/f2-ar-01/README.md",
+    "sha256": "7cfe7b57a93a5599114d9ebddd479a478b286bae5c31175fff8766b409f0d851",
+    "bytes": 1115
+  },
+  {
     "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F1_PRODUCT_DECISION_RECORD_v0.1.md",
     "sha256": "c653fd8f98ced9b2ba4f71f2758250392348d8af25e123b957a0f3430e9869e4",
     "bytes": 4131
