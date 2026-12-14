@@ -8,7 +8,7 @@
   "review_function_count": 5,
   "independent_qualified_reviewers_verified": 0,
   "independence": "SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT",
-  "index_status": "PARTIAL_SUBMISSION_EV02_HUMAN_ACCEPTED",
+  "index_status": "PARTIAL_SUBMISSION_EV02_HUMAN_ACCEPTED_EV01_EV03_PREPARED",
   "finding_status": "OPEN",
   "milestone_gate": "M0_NO_GO",
   "executable_authorization": false,
@@ -16,13 +16,15 @@
     {
       "id": "EV-PM-02-01",
       "requirement": "Named reviewer roster and formal authority",
-      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
-      "status": "DRAFT",
+      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md",
+      "status": "PREPARED",
       "verified_artifact_uri": null,
       "actual_sha256": null,
       "independent_hash_check": "NOT_CHECKED",
       "human_decision": "PENDING",
-      "approval_reference": null
+      "approval_reference": null,
+      "superseded_draft_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
+      "attestation_required": "Owner comment per Authority Register v0.2 section 7"
     },
     {
       "id": "EV-PM-02-02",
@@ -65,18 +67,43 @@
           "exact_bytes": 6147,
           "baseline_commit": "117ad309851d1a3cbbe2e04efce4e850e95523ea"
         }
+      ],
+      "follow_up_condition_status": "PREPARED: Permission/SoD Matrix v0.2 (section 5) and Authority Register v0.2 (section 6); owner acceptance pending",
+      "follow_up_artifacts": [
+        "docs/governance/m0/m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.2.md",
+        "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md"
       ]
     },
     {
       "id": "EV-PM-02-03",
       "requirement": "Individual F1–F5 reviewer decisions bound to artifact/version/hash",
       "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md",
-      "status": "MISSING",
+      "status": "PREPARED",
       "verified_artifact_uri": null,
       "actual_sha256": null,
       "independent_hash_check": "NOT_CHECKED",
       "human_decision": "PENDING",
-      "approval_reference": null
+      "approval_reference": null,
+      "acceptance_rule": "Option A: all five function records must be APPROVE, owner-authenticated",
+      "function_records": [
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F1_PRODUCT_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F2_ARCHITECTURE_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F3_SECURITY_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F4_ME_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F5_KHMER_DECISION_RECORD_v0.1.md"
+      ],
+      "independent_reviewer_required": {
+        "F2": "REQUIRED_NOT_APPOINTED",
+        "F3": "REQUIRED_NOT_APPOINTED",
+        "F4": "REQUIRED_NOT_APPOINTED"
+      },
+      "blocked_by": [
+        "AR-01",
+        "SE-01",
+        "SE-04",
+        "DO-01",
+        "KH-01"
+      ]
     }
   ],
   "safeguards": {
@@ -85,5 +112,12 @@
     "no_generated_human_signatures": true,
     "no_sensitive_provider_egress": true,
     "independent_qualified_assurance_as_required": "BLOCKED_UNTIL_PROVIDED"
+  },
+  "ev03_scope_interpretation": {
+    "option": "A",
+    "meaning": "Each function F1-F5 must record APPROVE for its exact hash-bound artifact",
+    "record": "docs/governance/m0/m0-2/pm-02/PM-02_EV03_SCOPE_DECISION_v0.1.md",
+    "source": "Owner choice in Claude Code chat 2026-12-14, relayed by AI",
+    "authenticated": false
   }
 }
