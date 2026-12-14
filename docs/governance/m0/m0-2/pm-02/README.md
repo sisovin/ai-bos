@@ -18,6 +18,10 @@
 - [Evidence and gate protocol](PM-02_EVIDENCE_AND_GATE_PROTOCOL_v0.1.md) — `EV-PM-02-01..03` exact mapping, gates, independent SHA-256 and closure checks.
 - [Individual review decision template](PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md) — blank function-specific human decision form; no signatures fabricated.
 - [Machine-readable candidate evidence index](PM-02_EVIDENCE_INDEX_v0.1.json) — draft status, no VERIFIED/APPROVED evidence.
+- [Authority Register v0.2](PM-02_AUTHORITY_REGISTER_v0.2.md) — candidate `EV-PM-02-01`; owner attestation pending (2026-12-14).
+- [Permission/SoD Matrix v0.2](PM-02_PERMISSION_AND_SOD_MATRIX_v0.2.md) — section 5 update for the EV-PM-02-02 follow-up condition.
+- [EV-PM-02-03 scope record — Option A](PM-02_EV03_SCOPE_DECISION_v0.1.md) — F1–F5 must each record APPROVE; owner confirmation pending.
+- [F1–F5 decision record drafts](ev-pm-02-03/) — unsigned forms with verified RC2 baseline hashes.
 - [Following workstream handoffs](M0-2_WORKSTREAM_HANDOFFS_v0.1.md) — AR-01, SE-01, SE-04, DO-01, KH-01 sequence and expected outputs.
 
 ## Authoritative baseline references

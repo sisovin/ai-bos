@@ -50,6 +50,31 @@
     "bytes": 715
   },
   {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-01_COMPLETION_AND_OPTION_A_SNAPSHOT_v0.1.md",
+    "sha256": "34fe625cdfd51cfecdb3fa81b6904f681517a8c11250ea6ebade0291d9883278",
+    "bytes": 687
+  },
+  {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-01_OWNER_ATTESTATION_SNAPSHOT_v0.1.md",
+    "sha256": "ec94258d07f6d19eb5790ee3cd0a774d3cb6d521e0a0214670a0fb062b332c07",
+    "bytes": 1541
+  },
+  {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-01_REGISTRATION_RECORD_v0.1.md",
+    "sha256": "38b10143fbd361304cb399b0b9bfc1a4b41e227a287587fd5bbf5f03e6be4926",
+    "bytes": 6685
+  },
+  {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-01_SUPERSEDED_REVIEW_6326469139_SNAPSHOT_v0.1.md",
+    "sha256": "a709e579951892f183e91659fef83f2933898472c9758004b0d53720a46743fe",
+    "bytes": 1431
+  },
+  {
+    "path": "evidence-management/evidence/PM-02/EV-PM-02-01_SUPERSEDED_REVIEW_6326523599_SNAPSHOT_v0.1.md",
+    "sha256": "948eb51baf940598a99f957b138dd3ad3592c1208b013a47a9fe73da99e385f8",
+    "bytes": 1599
+  },
+  {
     "path": "evidence-management/evidence/PM-02/EV-PM-02-02_HUMAN_DECISION_COMMENT_SNAPSHOT_v0.1.md",
     "sha256": "5a1be092f70d67c7065a8ed26431e3c7a93466d4985cb291edb0ad871c090f7f",
     "bytes": 1517
@@ -76,8 +101,8 @@
   },
   {
     "path": "evidence-management/evidence/PM-02/README.md",
-    "sha256": "63fc3f1a1096455131f24d8eb390a91893f534b246f567a4c87bc9021048c291",
-    "bytes": 4795
+    "sha256": "2e9433404582d91f3ccf65125ef040dbffbb0a793330bda68745f20365fc6f2f",
+    "bytes": 7242
   },
   {
     "path": "evidence-management/evidence/SE-01/README.md",
@@ -111,8 +136,8 @@
   },
   {
     "path": "evidence-management/MANIFEST_SHA256.json",
-    "sha256": "c1c98e7520b2dc4719f2e3c5121909f947b02896d2f9dbc7ef36905b09620c80",
-    "bytes": 7029
+    "sha256": "d8d3feaf6ec4ca563b429690d6eb9eefaaa7c6da3a3324a46c79645ce66453b2",
+    "bytes": 8054
   },
   {
     "path": "evidence-management/README.md",
@@ -185,6 +210,31 @@
     "bytes": 2705
   },
   {
+    "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F1_PRODUCT_DECISION_RECORD_v0.1.md",
+    "sha256": "c653fd8f98ced9b2ba4f71f2758250392348d8af25e123b957a0f3430e9869e4",
+    "bytes": 4131
+  },
+  {
+    "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F2_ARCHITECTURE_DECISION_RECORD_v0.1.md",
+    "sha256": "16a1e5aa604129d65dc0960fc6d3a698ad0f026002985014102e6231ffacb839",
+    "bytes": 4046
+  },
+  {
+    "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F3_SECURITY_DECISION_RECORD_v0.1.md",
+    "sha256": "b8135046852eeddc6599042469447a1fd96fec988518c5667ecc12fbaa0ac86c",
+    "bytes": 4062
+  },
+  {
+    "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F4_ME_DECISION_RECORD_v0.1.md",
+    "sha256": "0b369921beec472582240d366bfc500cc5d92b0fabaaad0f33346fc8846f1e9e",
+    "bytes": 4007
+  },
+  {
+    "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F5_KHMER_DECISION_RECORD_v0.1.md",
+    "sha256": "08083e525d7190c366832912a8922d0190d2aa31a392402e3d9d6a2d60de1a75",
+    "bytes": 3886
+  },
+  {
     "path": "m0-2/pm-02/M0-2_WORKSTREAM_HANDOFFS_v0.1.md",
     "sha256": "4e4fbae83255d77298f218d12588e9a7ea6cc491a0e09a015d536ebb1cd6878b",
     "bytes": 11525
@@ -195,19 +245,34 @@
     "bytes": 6147
   },
   {
+    "path": "m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md",
+    "sha256": "4daf2b677bc97cdcb1c598244dc7f32b1d65f4be2de0910ec02f4cc0423a24cf",
+    "bytes": 9963
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_EV03_SCOPE_DECISION_v0.1.md",
+    "sha256": "eb0664aef219c24a6978eea96d0862c65001016f2474c9e0154f89dcb4fc71e3",
+    "bytes": 3596
+  },
+  {
     "path": "m0-2/pm-02/PM-02_EVIDENCE_AND_GATE_PROTOCOL_v0.1.md",
     "sha256": "a0d055b6b3ac27833e1c0e28214140e1084faffbf64ef0c3c9eaaf86d2c8a8eb",
     "bytes": 6291
   },
   {
     "path": "m0-2/pm-02/PM-02_EVIDENCE_INDEX_v0.1.json",
-    "sha256": "3f7d9b511cb036973fa3cf6cd885dc42e32f823b36033e618b4ddcd5c01b76e8",
-    "bytes": 4916
+    "sha256": "b2c45972b969542a8255d601a563e91a267f6ab6367c5790d2575543be5de5dc",
+    "bytes": 9608
   },
   {
     "path": "m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.1.md",
     "sha256": "6e82ac00a4b1cf4fa13b803308451d70e012a12987dc3cd34b355b60eb6b979f",
     "bytes": 5644
+  },
+  {
+    "path": "m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.2.md",
+    "sha256": "020b1942e3840f7442e74d4e3ae143f2c8282f7be4fee6e8c7d9540b406f4f0a",
+    "bytes": 6747
   },
   {
     "path": "m0-2/pm-02/PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md",
@@ -216,8 +281,8 @@
   },
   {
     "path": "m0-2/pm-02/README.md",
-    "sha256": "89139088bb23cd330375febb6366a0d6f7487286f17f1ecbd353d1861e73cfc2",
-    "bytes": 3187
+    "sha256": "62b54278ce056a164175bec48e336b680bfe3bfa0fbf04b4099782b836a77d34",
+    "bytes": 3698
   },
   {
     "path": "M0-AUDIT-REPORT_v0.4.md",
