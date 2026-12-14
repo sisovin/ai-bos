@@ -55,6 +55,21 @@ The owner designated comment 7691846103 as canonical and declared that it supers
   - **Explicit acceptance of consequences 1–5 is not recorded.** The consequences still follow from Option A and from the owner's own statements (F2/F3/F4 independent review required).
   - The owner did not report their own hash of the scope record. The binding rests on commit `b00f176`.
 
+## 5A. Registrar correction — PR #12 state at the time of the posts
+
+The registrar did not check the PR state when it first captured the posts. GitHub issue events for PR #12 show:
+
+| Time (UTC) | Event | Actor |
+|---|---|---|
+| 2026-12-14T07:54:30Z | closed (not merged) | `sisovin` |
+| 2026-12-14T07:55:18Z | head branch deleted | `sisovin` |
+| 2026-12-14T08:33:00Z | reopened | `sisovin` account. The AI ran `gh pr reopen 12` on the owner's explicit instruction, using the owner's authenticated CLI session. |
+
+- Review 6326469139 was posted while the PR was open. Review 6326523599 (07:53:51Z) was posted 39 seconds before the close.
+- Comments 7691846103 and 7691953858 were posted **while PR #12 was closed**.
+- The head branch was restored when the AI pushed commit `7b84f61` before the reopen.
+- **Effect on evidence:** none on authenticity or hash binding. The posts are by `sisovin` (OWNER), and commit `b00f176` stays reachable from the restored branch and from `refs/pull/12/head` history. The record is corrected so it does not imply that the PR was open throughout.
+
 ## 6. What this does not do
 
 It does not accept EV-PM-02-03, close PM-02, appoint an independent reviewer, approve any RC2 document, or authorize M0 GO or M1.

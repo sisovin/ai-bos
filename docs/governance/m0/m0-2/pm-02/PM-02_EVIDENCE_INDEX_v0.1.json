@@ -55,7 +55,8 @@
       },
       "open_owner_fields": [
         "Permission/SoD Matrix v0.2 effective date not selected"
-      ]
+      ],
+      "pr_state_note": "PR #12 closed by sisovin 2026-12-14T07:54:30Z and head branch deleted 07:55:18Z; comments 7691846103 and 7691953858 posted while closed; reopened 08:33:00Z (gh CLI run by AI on owner instruction). See registration record section 5A."
     },
     {
       "id": "EV-PM-02-02",
