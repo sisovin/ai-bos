@@ -157,7 +157,7 @@ Claude MUST NOT: approve its own output; treat Copilot/Gemini/ChatGPT consensus 
 
 ### 6.1 Coordination diagram (policy intent, not deployed software)
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     H[Human Project Owner: accountable decision]
     W[Versioned authorized Work Packet]
@@ -181,7 +181,7 @@ flowchart TD
     Q -->|No| B
     B --> W
     Q -->|Yes with required gates| X
-\`\`\`
+```
 
 All arrows are **proposed operational responsibilities**, not evidence of configured API connections, executed model calls or granted repository permissions.
 
@@ -215,7 +215,7 @@ Every non-trivial cross-AI task MUST use a versioned work packet with: `work_id`
 }
 ```
 
-A `TO_BE_CAPTURED` hash is not valid evidence: it must be replaced with the real SHA-256 before a frozen review.
+A `TO_BE_CAPTURED` hash is not valid evidence: it must be replaced with the real SHA-256 before a frozen review. **Compatibility rule:** the historical Section 7.1 inline v1.0 example is NOT operationally conformant and MUST NOT be used as authorization. Use canonical **Multi-AI Work Packet v1.0.1** with all 20 mandatory named fields per GOV-ERR-002; any new AI-role fields are supplementary, not replacements.
 
 ## 8. Evidence standard and reproducible verification
 
@@ -340,7 +340,7 @@ An approval record MUST bind:
 
 The owner should approve this framework only after the following checks are satisfied or explicitly blocked with a plan:
 
-| ID | Test / condition | v1.0 preparation status |
+| ID | Test / condition | v1.1 review-candidate status |
 |---|---|---|
 | GOV-AC-01 | Sole human owner and AI-role boundaries named | Defined; owner sign-off pending |
 | GOV-AC-02 | Five review perspectives not misrepresented as five humans | Defined; owner sign-off pending |
@@ -366,7 +366,7 @@ The owner should approve this framework only after the following checks are sati
 
 ## 15. Decision and adoption record (uncompleted)
 
-**Proposed owner decision**: `[ ] ADOPT v1.1 AS WORKING POLICY SUBJECT TO GATES   [ ] REQUEST CHANGES   [ ] REJECT`  
+**Proposed owner decision (UNSIGNED):** [ ] ADOPT v1.1 AS WORKING POLICY SUBJECT TO GATES; [ ] REQUEST CHANGES; [ ] REJECT  
 **Owner:** Chieng Sisovin  
 **Decision source / authenticated reference:** `PENDING`  
 **Exact v1.1 document SHA-256:** `TO_BE_RECORDED_AT_OWNER_DECISION`  
