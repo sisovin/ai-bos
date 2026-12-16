@@ -1,0 +1,35 @@
+# PROTOTYPE (M0-CGO-001 / WP-PROTO-CC-001). Local only. Synthetic data only. No AI provider calls.
+name: aibos-proto-command-center
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set in .env}
+      POSTGRES_DB: aibos_proto
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "postgres"], interval: 2s, retries: 30 }
+    networks: [internal]
+  init:
+    build: ./backend
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      PGSUPER_URL: postgresql://postgres:${POSTGRES_PASSWORD}@db:5432/aibos_proto
+      AIBOS_OWNER_PASSWORD: ${AIBOS_OWNER_PASSWORD:?set in .env}
+      AIBOS_APP_PASSWORD: ${AIBOS_APP_PASSWORD:?set in .env}
+      PYTHON: python
+    command: ["bash", "scripts/init_db.sh"]
+    restart: "no"
+    networks: [internal]
+  api:
+    build: ./backend
+    depends_on: { init: { condition: service_completed_successfully } }
+    environment:
+      AIBOS_APP_DATABASE_URL: postgresql://aibos_app:${AIBOS_APP_PASSWORD}@db:5432/aibos_proto
+    ports: ["127.0.0.1:8000:8000"]
+    networks: [internal]
+  web:
+    build: { context: ./frontend, args: { NEXT_PUBLIC_API_BASE: "http://localhost:8000" } }
+    depends_on: [api]
+    ports: ["127.0.0.1:3000:3000"]
+    networks: [internal]
+networks:
+  internal: {}
