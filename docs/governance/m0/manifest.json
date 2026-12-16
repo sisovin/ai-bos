@@ -225,9 +225,14 @@
     "bytes": 23389
   },
   {
+    "path": "m0-2/f2-ar-01/F2_AR-01_OWNER_DECISIONS_v0.2.md",
+    "sha256": "777459b74a50ae1671e0503c12f35becd141a9acfae5be459b5a0de1721899f5",
+    "bytes": 34855
+  },
+  {
     "path": "m0-2/f2-ar-01/README.md",
-    "sha256": "7cfe7b57a93a5599114d9ebddd479a478b286bae5c31175fff8766b409f0d851",
-    "bytes": 1115
+    "sha256": "84dae1938f97484a2d64f220f8f728c3767bc9f816cfd1150246df2f44b7d463",
+    "bytes": 1437
   },
   {
     "path": "m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F1_PRODUCT_DECISION_RECORD_v0.1.md",
