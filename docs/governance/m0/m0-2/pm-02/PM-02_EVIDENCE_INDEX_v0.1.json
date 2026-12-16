@@ -8,7 +8,7 @@
   "review_function_count": 5,
   "independent_qualified_reviewers_verified": 0,
   "independence": "SINGLE_OWNER_AI_ASSISTED_NOT_INDEPENDENT",
-  "index_status": "PARTIAL_SUBMISSION_EV02_HUMAN_ACCEPTED",
+  "index_status": "PARTIAL_EV01_EV02_HUMAN_ACCEPTED_EV03_PREPARED",
   "finding_status": "OPEN",
   "milestone_gate": "M0_NO_GO",
   "executable_authorization": false,
@@ -16,13 +16,47 @@
     {
       "id": "EV-PM-02-01",
       "requirement": "Named reviewer roster and formal authority",
-      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
-      "status": "DRAFT",
-      "verified_artifact_uri": null,
-      "actual_sha256": null,
-      "independent_hash_check": "NOT_CHECKED",
-      "human_decision": "PENDING",
-      "approval_reference": null
+      "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md",
+      "status": "HUMAN_ACCEPTED",
+      "verified_artifact_uri": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md",
+      "actual_sha256": "4daf2b677bc97cdcb1c598244dc7f32b1d65f4be2de0910ec02f4cc0423a24cf",
+      "independent_hash_check": "PASSED",
+      "human_decision": "ACCEPTED",
+      "approval_reference": "https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691846103",
+      "superseded_draft_path": "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.1.md",
+      "attestation_required": "Owner comment per Authority Register v0.2 section 7",
+      "exact_bytes": 9963,
+      "artifact_commit": "b00f17613aa2e1429b2e701f540064afb9be4da6",
+      "independent_hash_check_note": "Owner-reported values in comment 7691846103 match Git blob bytes at b00f176; owner's check time not recorded (before 2026-12-14T08:07:24Z)",
+      "human_decision_scope": "ATTEST_ROSTER_v0.2_AS_EVIDENCE_FOR_EV-PM-02-01_ONLY",
+      "human_reviewer": "Chieng Sisovin (Project Owner; self-review, not independent)",
+      "approval_reference_author": "sisovin (author_association: OWNER)",
+      "approval_reference_created_at": "2026-12-14T08:07:24Z",
+      "approval_reference_utf8_bytes": 1541,
+      "approval_reference_sha256": "ec94258d07f6d19eb5790ee3cd0a774d3cb6d521e0a0214670a0fb062b332c07",
+      "approval_reference_snapshot": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-01_OWNER_ATTESTATION_SNAPSHOT_v0.1.md",
+      "completion_reference": "https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691953858",
+      "completion_reference_created_at": "2026-12-14T08:12:05Z",
+      "completion_reference_last_edited_at_capture": "2026-12-14T08:20:28Z",
+      "completion_reference_utf8_bytes": 687,
+      "completion_reference_sha256": "34fe625cdfd51cfecdb3fa81b6904f681517a8c11250ea6ebade0291d9883278",
+      "completion_reference_snapshot": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-01_COMPLETION_AND_OPTION_A_SNAPSHOT_v0.1.md",
+      "superseded_posts": [
+        "https://github.com/sisovin/ai-bos/pull/12#pullrequestreview-6326469139",
+        "https://github.com/sisovin/ai-bos/pull/12#pullrequestreview-6326523599"
+      ],
+      "registration_record": "docs/governance/m0/evidence-management/evidence/PM-02/EV-PM-02-01_REGISTRATION_RECORD_v0.1.md",
+      "independent_review_required": {
+        "F1": "NOT_REQUIRED",
+        "F2": "REQUIRED",
+        "F3": "REQUIRED",
+        "F4": "REQUIRED",
+        "F5": "NOT_REQUIRED"
+      },
+      "open_owner_fields": [
+        "Permission/SoD Matrix v0.2 effective date not selected"
+      ],
+      "pr_state_note": "PR #12 closed by sisovin 2026-12-14T07:54:30Z and head branch deleted 07:55:18Z; comments 7691846103 and 7691953858 posted while closed; reopened 08:33:00Z (gh CLI run by AI on owner instruction). See registration record section 5A."
     },
     {
       "id": "EV-PM-02-02",
@@ -65,18 +99,45 @@
           "exact_bytes": 6147,
           "baseline_commit": "117ad309851d1a3cbbe2e04efce4e850e95523ea"
         }
+      ],
+      "follow_up_condition_status": "CLOSED: owner accepted Matrix v0.2 section 5 (PR #12 comment 7691846103, Item 5); Matrix effective date still PENDING",
+      "follow_up_artifacts": [
+        "docs/governance/m0/m0-2/pm-02/PM-02_PERMISSION_AND_SOD_MATRIX_v0.2.md",
+        "docs/governance/m0/m0-2/pm-02/PM-02_AUTHORITY_REGISTER_v0.2.md"
       ]
     },
     {
       "id": "EV-PM-02-03",
       "requirement": "Individual F1–F5 reviewer decisions bound to artifact/version/hash",
       "draft_candidate_path": "docs/governance/m0/m0-2/pm-02/PM-02_REVIEW_DECISION_TEMPLATE_v0.1.md",
-      "status": "MISSING",
+      "status": "PREPARED",
       "verified_artifact_uri": null,
       "actual_sha256": null,
       "independent_hash_check": "NOT_CHECKED",
       "human_decision": "PENDING",
-      "approval_reference": null
+      "approval_reference": null,
+      "acceptance_rule": "Option A: all five function records must be APPROVE, owner-authenticated",
+      "function_records": [
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F1_PRODUCT_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F2_ARCHITECTURE_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F3_SECURITY_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F4_ME_DECISION_RECORD_v0.1.md",
+        "docs/governance/m0/m0-2/pm-02/ev-pm-02-03/EV-PM-02-03_F5_KHMER_DECISION_RECORD_v0.1.md"
+      ],
+      "independent_reviewer_required": {
+        "F1": "NOT_REQUIRED",
+        "F2": "REQUIRED_NOT_APPOINTED",
+        "F3": "REQUIRED_NOT_APPOINTED",
+        "F4": "REQUIRED_NOT_APPOINTED",
+        "F5": "NOT_REQUIRED"
+      },
+      "blocked_by": [
+        "AR-01",
+        "SE-01",
+        "SE-04",
+        "DO-01",
+        "KH-01"
+      ]
     }
   ],
   "safeguards": {
@@ -85,5 +146,15 @@
     "no_generated_human_signatures": true,
     "no_sensitive_provider_egress": true,
     "independent_qualified_assurance_as_required": "BLOCKED_UNTIL_PROVIDED"
+  },
+  "ev03_scope_interpretation": {
+    "option": "A",
+    "meaning": "Each function F1-F5 must record APPROVE for its exact hash-bound artifact",
+    "record": "docs/governance/m0/m0-2/pm-02/PM-02_EV03_SCOPE_DECISION_v0.1.md",
+    "source": "Owner choice in Claude Code chat 2026-12-14, relayed by AI",
+    "authenticated": true,
+    "authentication_reference": "https://github.com/sisovin/ai-bos/pull/12#issuecomment-7691953858",
+    "bound_commit": "b00f17613aa2e1429b2e701f540064afb9be4da6",
+    "limitations": "Final comment body confirms Option A only; explicit acceptance of consequences 1-5 and owner's own scope-record hash were removed in the 08:20:28Z edit and are not recorded"
   }
 }
